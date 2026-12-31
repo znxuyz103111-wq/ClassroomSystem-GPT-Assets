@@ -1,0 +1,148 @@
+{
+  "width": 4096,
+  "height": 2048,
+  "waterline": 1230,
+  "sources": {
+    "left": {
+      "dimensions": [
+        1942,
+        809
+      ],
+      "mode": "RGBA",
+      "alpha0Pixels": 784712,
+      "nonzeroRGBBehindZeroAlpha": 1415,
+      "bboxAlphaGt8": [
+        9,
+        4,
+        1909,
+        778
+      ],
+      "sha256": "b8bdb15f5ea9ce687d1d7f897dbcd3de8fe90d85fc7e97f25fca5d3573eb9cec",
+      "nativeScale": 1,
+      "placement": [
+        24,
+        454
+      ],
+      "waterline": 1230
+    },
+    "right": {
+      "dimensions": [
+        1983,
+        793
+      ],
+      "mode": "RGBA",
+      "alpha0Pixels": 736512,
+      "nonzeroRGBBehindZeroAlpha": 834,
+      "bboxAlphaGt8": [
+        21,
+        13,
+        1965,
+        746
+      ],
+      "sha256": "c35301bfc19958704639e3af0addc6ff5413fb09cf84fc8f54cd4ffb281f5734",
+      "nativeScale": 1,
+      "placement": [
+        2080,
+        492
+      ],
+      "waterline": 1230
+    }
+  },
+  "final": {
+    "dimensions": [
+      4096,
+      2048
+    ],
+    "mode": "RGBA",
+    "alpha0Pixels": 5872958,
+    "nonzeroRGBBehindZeroAlpha": 0,
+    "bboxAlphaGt8": [
+      29,
+      458,
+      4045,
+      1655
+    ],
+    "sha256": "195247a8129419a12e8a6d4a3e752f95225d420d8f7d291502ba4006d6aa304d"
+  },
+  "geometry": {
+    "dimensions": [
+      4096,
+      2048
+    ],
+    "mode": "RGBA",
+    "alpha0Pixels": 6890744,
+    "nonzeroRGBBehindZeroAlpha": 0,
+    "bboxAlphaGt8": [
+      33,
+      458,
+      4045,
+      1230
+    ],
+    "sha256": "57db9f527d95dcaefaf04f1e3fc4117034523438d62441ea6ab7dab64a211557"
+  },
+  "reflection": {
+    "dimensions": [
+      4096,
+      2048
+    ],
+    "mode": "RGBA",
+    "alpha0Pixels": 7370822,
+    "nonzeroRGBBehindZeroAlpha": 0,
+    "bboxAlphaGt8": [
+      29,
+      1230,
+      4043,
+      1655
+    ],
+    "sha256": "f8a9e48668439b83767ef1ec2ddb0dc82cb0b3f8e11305fec95ee1fabdbcd6ca"
+  },
+  "losslessRGBAReadbackDifferences": 0,
+  "reflectionSupportedPixels": 1017786,
+  "reflectionOutsideSourceSupport": 0,
+  "seawallContactFractionCentral80Percent": {
+    "left": 1,
+    "right": 1
+  },
+  "reflectionVerticalScale": 0.68,
+  "maxHorizontalWarpApproxPx": 19,
+  "frameEdgesAlphaNonzero": 0,
+  "status": "formal FAR candidate; actual SKY, MID, NEAR, FULL and runtime QA pending",
+  "gitVerifiedBlobs": [
+    {
+      "name": "sources/left-original.png",
+      "sha": "2010beac5cd3c9d3ea34d4884146723fba116c58",
+      "size": 1999901
+    },
+    {
+      "name": "sources/right-original.png",
+      "sha": "485e74b30ca96c35bec0e97804efd34fd66cf8ee",
+      "size": 2186423
+    },
+    {
+      "name": "Y1-02-far.png",
+      "sha": "30acd8476409f943c74cb6e096d70dd49185918b",
+      "size": 6055454
+    },
+    {
+      "name": "Y1-02-far-geometry.png",
+      "sha": "47920661a2eaf524379e18cf8976a9952e297e31",
+      "size": 3806888
+    },
+    {
+      "name": "Y1-02-far-reflection.png",
+      "sha": "763db3243ac6aaf977209d0ef2ab6853c7dc1de4",
+      "size": 2285767
+    },
+    {
+      "name": "QA-far-on-reference.png",
+      "sha": "331337af777174599dcd765cf31c21fa4df1e254",
+      "size": 694373
+    },
+    {
+      "name": "QA-native-left.png",
+      "sha": "6d8d98ae1d20cbf50ae4b1b9773b4cd0f80a7114",
+      "size": 912106
+    }
+  ],
+  "recordNote": "工作環境斷線前真實工具輸出量測值抄錄；右岸1:1及300%QA視圖已實際觀看但未上傳，待環境恢復。"
+}
