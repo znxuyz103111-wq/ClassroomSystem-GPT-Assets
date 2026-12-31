@@ -1,0 +1,242 @@
+{
+  "source": {
+    "cloud-rejected-original.png": {
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha0": 1066301,
+      "hiddenRGB": 53,
+      "bboxGt8": [
+        69,
+        157,
+        2115,
+        557
+      ],
+      "sha256": "b1fab485643cca894d6c7eab9b3130fcfd60a7f1055b970c946dfbb0cffdedb6"
+    },
+    "lantern-original.png": {
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha0": 693016,
+      "hiddenRGB": 1684263,
+      "bboxGt8": [
+        30,
+        152,
+        994,
+        1375
+      ],
+      "sha256": "0fc06320973b65ba4049293bdfe694f5ec2a81a7015053a46b8377b88492483a"
+    },
+    "mountain-left-original.png": {
+      "size": [
+        1983,
+        793
+      ],
+      "mode": "RGBA",
+      "alpha0": 1096130,
+      "hiddenRGB": 131,
+      "bboxGt8": [
+        0,
+        244,
+        1982,
+        732
+      ],
+      "sha256": "16bea207a81b425342f13cb9e3973711dec4af81281b3fec60f2544f57878e8b"
+    },
+    "mountain-right-original.png": {
+      "size": [
+        1983,
+        793
+      ],
+      "mode": "RGBA",
+      "alpha0": 795535,
+      "hiddenRGB": 107,
+      "bboxGt8": [
+        0,
+        306,
+        1983,
+        793
+      ],
+      "sha256": "f8fd24a412bc3a7155e2ec15c5ca229b71881fe30806d762996054eae6946ce8"
+    },
+    "cloud-wisp-original.png": {
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alpha0": 606381,
+      "hiddenRGB": 85,
+      "bboxGt8": [
+        57,
+        46,
+        2096,
+        673
+      ],
+      "sha256": "ad821b49af283ec3abaf91bfec7ec248ba4cc548c32b121abbda5e3f304f6718"
+    }
+  },
+  "outputs": {
+    "Y1-02-sky.png": {
+      "size": [
+        4096,
+        2048
+      ],
+      "mode": "RGB",
+      "readbackDifferences": 0,
+      "sha256": "5748ed51209d6d196c37118254fa1107f84c3bbf96e7bae2680d2affc5ac0bb2"
+    },
+    "Y1-02-sky-no-lanterns.png": {
+      "size": [
+        4096,
+        2048
+      ],
+      "mode": "RGB",
+      "readbackDifferences": 0,
+      "sha256": "1e83a3851e968ccbc0a35a1bee8b74c61e60eee861f015617e1bc52fd17adc6e"
+    },
+    "Y1-02-sky-wide.png": {
+      "size": [
+        2560,
+        1440
+      ],
+      "mode": "RGB",
+      "readbackDifferences": 0,
+      "sha256": "4d4047c34b652e7c6dd3534f722c82b43459d1cd366a583538c19076ccba9273"
+    },
+    "sky-master-4096x2304.png": {
+      "size": [
+        4096,
+        2304
+      ],
+      "mode": "RGB",
+      "readbackDifferences": 0,
+      "sha256": "4820ac4a33e6d00713c9fec3ca39e09c677567dfe811f164ea2939a80ea4b4a4"
+    }
+  },
+  "nativeMaster": [
+    4096,
+    2304
+  ],
+  "skySceneMasterCrop": [
+    0,
+    960,
+    4096,
+    2190
+  ],
+  "wideMasterCrop": [
+    768,
+    270,
+    3328,
+    1710
+  ],
+  "waterlineY": 1230,
+  "starCount": 1330,
+  "starGeneratedNative": true,
+  "cloudPlacements": [
+    {
+      "x": 30,
+      "y": 910,
+      "scale": 0.84,
+      "opacityFactor": 0.45
+    },
+    {
+      "x": 2420,
+      "y": 420,
+      "scale": 0.73,
+      "opacityFactor": 0.64
+    },
+    {
+      "x": 610,
+      "y": 1590,
+      "scale": 0.91,
+      "opacityFactor": 0.48
+    },
+    {
+      "x": 2560,
+      "y": 1310,
+      "scale": 0.64,
+      "opacityFactor": 0.6
+    }
+  ],
+  "cloudRejectedSource": "cloud-rejected-original.png",
+  "cloudSourceAdopted": "cloud-wisp-original.png, reduced luminance and alpha",
+  "skyLanternInstances": [
+    {
+      "masterX": 845,
+      "masterY": 555,
+      "height": 43,
+      "angle": -7,
+      "opacity": 0.77
+    },
+    {
+      "masterX": 3100,
+      "masterY": 690,
+      "height": 56,
+      "angle": 5,
+      "opacity": 0.9
+    },
+    {
+      "masterX": 1160,
+      "masterY": 1125,
+      "height": 35,
+      "angle": -4,
+      "opacity": 0.78
+    },
+    {
+      "masterX": 3240,
+      "masterY": 1310,
+      "height": 43,
+      "angle": 7,
+      "opacity": 0.85
+    },
+    {
+      "masterX": 680,
+      "masterY": 1460,
+      "height": 55,
+      "angle": -6,
+      "opacity": 0.87
+    },
+    {
+      "masterX": 3550,
+      "masterY": 1590,
+      "height": 34,
+      "angle": 4,
+      "opacity": 0.7
+    },
+    {
+      "masterX": 990,
+      "masterY": 1760,
+      "height": 25,
+      "angle": 2,
+      "opacity": 0.7
+    }
+  ],
+  "mountainPlacements": [
+    {
+      "source": "mountain-left-original.png",
+      "x": 0,
+      "y": 515,
+      "scale": 1.0,
+      "innerEdgeFadePx": 160
+    },
+    {
+      "source": "mountain-right-original.png",
+      "x": 2113,
+      "y": 435,
+      "scale": 1.0,
+      "innerEdgeFadePx": 160
+    }
+  ],
+  "sharedMasterOverlapPixels": 1920000,
+  "sharedMasterOverlapDifferences": 0,
+  "unoccludedFinalOverlapPixels": 1920000,
+  "unoccludedFinalOverlapRGBDifferences": 0,
+  "waterBaseOnly": true,
+  "status": "SKY and sky-wide native candidate; NEAR/FULL, actual camera/runtime QA pending"
+}
