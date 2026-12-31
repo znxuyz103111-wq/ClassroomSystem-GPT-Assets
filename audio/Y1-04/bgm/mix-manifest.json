@@ -1,0 +1,86 @@
+{
+  "theme": "Y1-04",
+  "batch": "32-B",
+  "format": "ogg/vorbis",
+  "sampleRate": 48000,
+  "channels": 2,
+  "bpm": 104,
+  "meter": "3/4",
+  "bars": 64,
+  "samples": 5316923,
+  "durationSeconds": 110.76922916666666,
+  "loop": true,
+  "loopStartSample": 0,
+  "loopEndSampleExclusive": 5316923,
+  "layers": [
+    {
+      "id": "base",
+      "file": "Y1-04-bgm-base.ogg",
+      "role": "draw page",
+      "gainWhenActive": 1
+    },
+    {
+      "id": "energy",
+      "file": "Y1-04-bgm-energy.ogg",
+      "role": "gather",
+      "gainWhenActive": 1
+    },
+    {
+      "id": "reveal",
+      "file": "Y1-04-bgm-reveal.ogg",
+      "role": "reveal",
+      "gainWhenActive": 1
+    }
+  ],
+  "allLayersStartAtSameTime": true,
+  "allOnTruePeakDBTP": -2.5311309476022146,
+  "sourceArrangement": "two repeats of three independent original 32-bar Sound takes; mild periodic gain arcs; not 64 unique composed bars",
+  "files": [
+    {
+      "path": "Y1-04-bgm-base.ogg",
+      "size": 2022620,
+      "sha": "8a33580b130bd2f1a1a87a04643d7a4a6c71474a"
+    },
+    {
+      "path": "Y1-04-bgm-energy.ogg",
+      "size": 2406641,
+      "sha": "f56e345802bdd08a50b9c2d965732a97728e0f20"
+    },
+    {
+      "path": "Y1-04-bgm-reveal.ogg",
+      "size": 2478043,
+      "sha": "b17cfa7288cd19eb0b0bb3d1e9bfed106fd34dc3"
+    },
+    {
+      "path": "sources/source-base.flac",
+      "size": 3362383,
+      "sha": "244a409e6fd8a53a15583d9912fd432fe11568d8"
+    },
+    {
+      "path": "sources/source-energy.flac",
+      "size": 2628538,
+      "sha": "4afbf6491e431e0294bf1613b8ce1aefc1878391"
+    },
+    {
+      "path": "sources/source-reveal.flac",
+      "size": 4078653,
+      "sha": "ad010ad972a69dec219c1df66f4c21fa1375982a"
+    },
+    {
+      "path": "QA-progressive-mix.ogg",
+      "size": 399567,
+      "sha": "9be12362ff9147afda644e54a866463205c974f7"
+    },
+    {
+      "path": "QA-loop-joint.ogg",
+      "size": 164798,
+      "sha": "bc4f433885451ef3c0f2c49cc8e5992dcd30ec5f"
+    },
+    {
+      "path": "QA-mid32-joint.ogg",
+      "size": 163614,
+      "sha": "f19a59ec225d10ea4f4c557e842e8d3c42dcfcce"
+    }
+  ],
+  "scope": "generic integration metadata; Claude map to actual audio library, no production code edits; subjectively audition and game synchronization pending"
+}
