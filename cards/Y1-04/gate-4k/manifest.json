@@ -1,0 +1,206 @@
+{
+  "theme": "Y1-04",
+  "batch": 25,
+  "formalAsset": {
+    "file": "Y1-04-gate.png",
+    "gitBlob": "45e7de7d684284c9a1711e2d97681e2111f425ae",
+    "width": 2560,
+    "height": 1440,
+    "channels": "RGB 8-bit sRGB",
+    "bytes": 4575185,
+    "decodedSamples": 11059200,
+    "mismatch": 0
+  },
+  "sourceFiles": [
+    {
+      "path": "../scene-4k/gate-source/gate-arch-native.png",
+      "gitBlob": "9d373858904cf2dcaac163f3a7f1547785d38dfa",
+      "role": "2172×1448 RGBA; central gate scaled 0.90"
+    },
+    {
+      "path": "../scene-4k/far/originals/castle-wings-native.png",
+      "gitBlob": "30876e8b6c19f5f7c0ca4802a4732f6eb8ff994d",
+      "role": "1774×887 RGBA; matched peripheral projection ~2.429×"
+    },
+    {
+      "path": "../scene-4k/sky/originals/cloud-center-native.png",
+      "gitBlob": "9b9b87b21909d5eef532438cf9ba2da74bbc0e76",
+      "role": "2172×724 RGBA; native 1:1 cloud"
+    },
+    {
+      "path": "../scene-4k/near/originals/sugar-marble-native.png",
+      "gitBlob": "1b3f3e96c79418b42a7aab64850d13d670643f03",
+      "role": "1254×1254 RGB; perspective floor microtexture"
+    },
+    {
+      "path": "../scene-4k/far/originals/foundation-native.png",
+      "gitBlob": "40f9901e4f985afe04d45ba09418c15b176c06c1",
+      "role": "2172×724 RGBA; matched original floor at camera projection, not native closeup"
+    },
+    {
+      "path": "../scene-4k/far/Y1-04-far.png",
+      "gitBlob": "9cb6a5b67dfd2aed12617bbb88ea3fb8d2b99c4e",
+      "role": "actual FAR used in motion QA"
+    },
+    {
+      "path": "../scene-4k/sky/Y1-04-sky.png",
+      "gitBlob": "9573d25b912c690bca63b24963c403b9ce956fdf",
+      "role": "actual SKY used in motion QA"
+    }
+  ],
+  "camera": {
+    "farGate": {
+      "x": 1718,
+      "y": 297,
+      "width": 660,
+      "height": 440
+    },
+    "nearGate": {
+      "x": 302.6,
+      "y": -34,
+      "scale": 0.9,
+      "width": 1954.8,
+      "height": 1303.2,
+      "baseY": 1269.2
+    },
+    "zoomAtMatch": 2.961818181818182,
+    "farCameraAnchor": {
+      "x": 2048,
+      "y": 551.573357888275
+    },
+    "transform": "X=1280+(farX-2048)*zoom; Y=-34+(farY-297)*zoom; near scale at other zoom=z/2.961818181818182",
+    "range": [
+      2.2,
+      3.6
+    ]
+  },
+  "motion": {
+    "file": "QA-gate-transition.png",
+    "gitBlob": "e30b54a252062fd77f55678d664f2320a0f9edb3",
+    "w": 640,
+    "h": 360,
+    "frames": 18,
+    "bytes": 7182266,
+    "crcBad": 0,
+    "playedOnce": true,
+    "fps": 12,
+    "approxSeconds": 1.75,
+    "frameMeta": [
+      {
+        "frame": 1,
+        "zoom": 2.2,
+        "closeupProgress": 0,
+        "flash": 0
+      },
+      {
+        "frame": 2,
+        "zoom": 2.2139629554243845,
+        "closeupProgress": 0.0009954832806570353,
+        "flash": 0
+      },
+      {
+        "frame": 3,
+        "zoom": 2.2535721555058013,
+        "closeupProgress": 0.014139823002462613,
+        "flash": 0
+      },
+      {
+        "frame": 4,
+        "zoom": 2.315408100956646,
+        "closeupProgress": 0.061894773461353886,
+        "flash": 0
+      },
+      {
+        "frame": 5,
+        "zoom": 2.396051292489314,
+        "closeupProgress": 0.16459505100014807,
+        "flash": 0
+      },
+      {
+        "frame": 6,
+        "zoom": 2.492082230816202,
+        "closeupProgress": 0.328272606982677,
+        "flash": 0
+      },
+      {
+        "frame": 7,
+        "zoom": 2.6000814166497053,
+        "closeupProgress": 0.5377179273679489,
+        "flash": 0
+      },
+      {
+        "frame": 8,
+        "zoom": 2.7166293507022186,
+        "closeupProgress": 0.755920997241075,
+        "flash": 0
+      },
+      {
+        "frame": 9,
+        "zoom": 2.838306533686139,
+        "closeupProgress": 0.9296672008734647,
+        "flash": 0
+      },
+      {
+        "frame": 10,
+        "zoom": 2.961693466313861,
+        "closeupProgress": 0.999999919608139,
+        "flash": 0
+      },
+      {
+        "frame": 11,
+        "zoom": 3.0833706492977817,
+        "closeupProgress": 1,
+        "flash": 0
+      },
+      {
+        "frame": 12,
+        "zoom": 3.1999185833502954,
+        "closeupProgress": 1,
+        "flash": 0
+      },
+      {
+        "frame": 13,
+        "zoom": 3.307917769183798,
+        "closeupProgress": 1,
+        "flash": 0.0006158801681896646
+      },
+      {
+        "frame": 14,
+        "zoom": 3.4039487075106862,
+        "closeupProgress": 1,
+        "flash": 0.08309332721989604
+      },
+      {
+        "frame": 15,
+        "zoom": 3.4845918990433544,
+        "closeupProgress": 1,
+        "flash": 0.20096801193419558
+      },
+      {
+        "frame": 16,
+        "zoom": 3.546427844494199,
+        "closeupProgress": 1,
+        "flash": 0.2747169258178458
+      },
+      {
+        "frame": 17,
+        "zoom": 3.5860370445756162,
+        "closeupProgress": 1,
+        "flash": 0.29811085376650726
+      },
+      {
+        "frame": 18,
+        "zoom": 3.6,
+        "closeupProgress": 1,
+        "flash": 0.3
+      }
+    ],
+    "notes": "Slow, once-only APNG actual raster frames. No audio; reference not production game."
+  },
+  "qa": {
+    "alignment": "QA-gate-alignment.png",
+    "detail": "QA-gate-detail-100percent.png",
+    "contact": "QA-transition-contact.png"
+  },
+  "status": "Central same-gate geometry statically verified; independent rendered motion reference; actual game/larger peripheral source details and device verification pending"
+}
