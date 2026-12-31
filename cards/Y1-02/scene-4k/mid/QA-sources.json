@@ -1,0 +1,24 @@
+{
+  "left": {
+    "file": "left-bridge-original.png",
+    "width": 1983,
+    "height": 793,
+    "depth": 8,
+    "colorType": 6,
+    "size": 1293324,
+    "pngChunks": 4,
+    "allPngChunkCRCMatch": true,
+    "gitBlobSha": "b685d3cbde8b94efd55b66e9795b1bbf5dea4be6"
+  },
+  "right": {
+    "file": "right-bridge-original.png",
+    "width": 1983,
+    "height": 793,
+    "depth": 8,
+    "colorType": 6,
+    "size": 1634196,
+    "pngChunks": 4,
+    "allPngChunkCRCMatch": true,
+    "gitBlobSha": "ed25a5f52fce92e60cc0ce594b35de3347d5d6af"
+  }
+}
