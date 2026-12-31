@@ -1,0 +1,29 @@
+{
+  "id": "Y1-01-fx-cloudburst",
+  "file": "Y1-01-fx-cloudburst.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "frameCount": 64,
+  "fps": 24,
+  "durationSeconds": 2.6666666666666665,
+  "order": "row-major-left-to-right-top-to-bottom",
+  "loop": false,
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "premultipliedAlpha": false,
+  "blend": "normal",
+  "optionalAdditive": {
+    "darkBackgroundOpacity": 0.8,
+    "midBrightBackgroundOpacity": 0.42,
+    "adjustInGame": true
+  },
+  "peakFrameOneBased": 20,
+  "usage": "stage 5 golden auspicious cloud burst",
+  "schemaNote": "通用交接格式；Claude 請依目前 ArcVfx.sheetFx 的實際 manifest schema 映射欄位，不宣稱為現有庫原生格式。"
+}
