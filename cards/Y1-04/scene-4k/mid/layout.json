@@ -1,0 +1,65 @@
+{
+  "theme": "Y1-04",
+  "canvas": {
+    "width": 4096,
+    "height": 2048
+  },
+  "assets": [
+    {
+      "source": "originals/causeway-native.png",
+      "x": 1280,
+      "y": 960,
+      "width": 1536,
+      "height": 1024,
+      "alphaRampWorldY": [
+        1025,
+        1130
+      ],
+      "colorGrade": "cream top gradient"
+    },
+    {
+      "source": "originals/caramel-left-native.png",
+      "x": 0,
+      "y": 645,
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "source": "originals/frosting-right-native.png",
+      "x": 2322,
+      "y": 645,
+      "width": 1774,
+      "height": 887
+    }
+  ],
+  "order": "causeway then left then right",
+  "checks": {
+    "relativeOffsets": [
+      [
+        -64,
+        -48
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        64,
+        48
+      ]
+    ],
+    "centralRegion": [
+      1970,
+      1030,
+      2125,
+      1349
+    ],
+    "minAlpha": [
+      255,
+      255,
+      255
+    ]
+  },
+  "near": "cover road front end with aligned near floor; check overlap under all camera moves",
+  "status": "MID delivered; full scene and in-game pending"
+}
