@@ -1,0 +1,1948 @@
+{
+  "meta": {
+    "width": 1024,
+    "height": 512,
+    "frames": 96,
+    "fps": 12,
+    "durationSeconds": 8,
+    "loop": true,
+    "plays": 0,
+    "crcBad": 0,
+    "sequenceBad": 0,
+    "roundtripMismatch": 0,
+    "illegalChanges": 0,
+    "distinct": 96,
+    "seamMismatch": 0,
+    "lastToFirstPixels": 3543,
+    "bytes": 2645690
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "time": 0,
+      "deltaPixels": 524288,
+      "changedFromBase": 4601,
+      "changedByRegion": [
+        0,
+        2005,
+        2056,
+        540
+      ],
+      "bbox": [
+        0,
+        0,
+        1023,
+        511
+      ],
+      "encodedBytes": 1009497
+    },
+    {
+      "frame": 2,
+      "time": 0.08333333333333333,
+      "deltaPixels": 3561,
+      "changedFromBase": 4891,
+      "changedByRegion": [
+        0,
+        2018,
+        2336,
+        537
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17149
+    },
+    {
+      "frame": 3,
+      "time": 0.16666666666666666,
+      "deltaPixels": 3491,
+      "changedFromBase": 4964,
+      "changedByRegion": [
+        0,
+        2013,
+        2417,
+        534
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 16752
+    },
+    {
+      "frame": 4,
+      "time": 0.25,
+      "deltaPixels": 3367,
+      "changedFromBase": 4999,
+      "changedByRegion": [
+        0,
+        2020,
+        2448,
+        531
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16158
+    },
+    {
+      "frame": 5,
+      "time": 0.3333333333333333,
+      "deltaPixels": 3268,
+      "changedFromBase": 5033,
+      "changedByRegion": [
+        0,
+        2024,
+        2463,
+        546
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 15793
+    },
+    {
+      "frame": 6,
+      "time": 0.4166666666666667,
+      "deltaPixels": 3249,
+      "changedFromBase": 5049,
+      "changedByRegion": [
+        0,
+        2021,
+        2482,
+        546
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 15743
+    },
+    {
+      "frame": 7,
+      "time": 0.5,
+      "deltaPixels": 3284,
+      "changedFromBase": 5053,
+      "changedByRegion": [
+        0,
+        2012,
+        2493,
+        548
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 15932
+    },
+    {
+      "frame": 8,
+      "time": 0.5833333333333334,
+      "deltaPixels": 3315,
+      "changedFromBase": 5066,
+      "changedByRegion": [
+        0,
+        2014,
+        2498,
+        554
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16118
+    },
+    {
+      "frame": 9,
+      "time": 0.6666666666666666,
+      "deltaPixels": 3428,
+      "changedFromBase": 5077,
+      "changedByRegion": [
+        0,
+        2014,
+        2500,
+        563
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 16689
+    },
+    {
+      "frame": 10,
+      "time": 0.75,
+      "deltaPixels": 3398,
+      "changedFromBase": 5080,
+      "changedByRegion": [
+        0,
+        2006,
+        2506,
+        568
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16733
+    },
+    {
+      "frame": 11,
+      "time": 0.8333333333333334,
+      "deltaPixels": 3415,
+      "changedFromBase": 5096,
+      "changedByRegion": [
+        0,
+        2009,
+        2516,
+        571
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 16749
+    },
+    {
+      "frame": 12,
+      "time": 0.9166666666666666,
+      "deltaPixels": 3366,
+      "changedFromBase": 5100,
+      "changedByRegion": [
+        0,
+        2004,
+        2518,
+        578
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 16782
+    },
+    {
+      "frame": 13,
+      "time": 1,
+      "deltaPixels": 3360,
+      "changedFromBase": 5101,
+      "changedByRegion": [
+        0,
+        2008,
+        2519,
+        574
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16796
+    },
+    {
+      "frame": 14,
+      "time": 1.0833333333333333,
+      "deltaPixels": 3436,
+      "changedFromBase": 5106,
+      "changedByRegion": [
+        0,
+        2007,
+        2523,
+        576
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17035
+    },
+    {
+      "frame": 15,
+      "time": 1.1666666666666667,
+      "deltaPixels": 3297,
+      "changedFromBase": 5090,
+      "changedByRegion": [
+        0,
+        2005,
+        2519,
+        566
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16118
+    },
+    {
+      "frame": 16,
+      "time": 1.25,
+      "deltaPixels": 3295,
+      "changedFromBase": 5079,
+      "changedByRegion": [
+        0,
+        2002,
+        2515,
+        562
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 16050
+    },
+    {
+      "frame": 17,
+      "time": 1.3333333333333333,
+      "deltaPixels": 3267,
+      "changedFromBase": 5076,
+      "changedByRegion": [
+        0,
+        2007,
+        2514,
+        555
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 15953
+    },
+    {
+      "frame": 18,
+      "time": 1.4166666666666667,
+      "deltaPixels": 3453,
+      "changedFromBase": 5083,
+      "changedByRegion": [
+        0,
+        2008,
+        2513,
+        562
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 16527
+    },
+    {
+      "frame": 19,
+      "time": 1.5,
+      "deltaPixels": 3444,
+      "changedFromBase": 5088,
+      "changedByRegion": [
+        0,
+        2011,
+        2511,
+        566
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 16735
+    },
+    {
+      "frame": 20,
+      "time": 1.5833333333333333,
+      "deltaPixels": 3591,
+      "changedFromBase": 5074,
+      "changedByRegion": [
+        0,
+        2011,
+        2502,
+        561
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 17452
+    },
+    {
+      "frame": 21,
+      "time": 1.6666666666666667,
+      "deltaPixels": 3534,
+      "changedFromBase": 5061,
+      "changedByRegion": [
+        0,
+        2012,
+        2493,
+        556
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17123
+    },
+    {
+      "frame": 22,
+      "time": 1.75,
+      "deltaPixels": 3678,
+      "changedFromBase": 5047,
+      "changedByRegion": [
+        0,
+        2006,
+        2484,
+        557
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17558
+    },
+    {
+      "frame": 23,
+      "time": 1.8333333333333333,
+      "deltaPixels": 3653,
+      "changedFromBase": 5029,
+      "changedByRegion": [
+        0,
+        2002,
+        2470,
+        557
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 17578
+    },
+    {
+      "frame": 24,
+      "time": 1.9166666666666667,
+      "deltaPixels": 3557,
+      "changedFromBase": 5010,
+      "changedByRegion": [
+        0,
+        1995,
+        2460,
+        555
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 17196
+    },
+    {
+      "frame": 25,
+      "time": 2,
+      "deltaPixels": 3786,
+      "changedFromBase": 4972,
+      "changedByRegion": [
+        0,
+        1998,
+        2424,
+        550
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 17187
+    },
+    {
+      "frame": 26,
+      "time": 2.0833333333333335,
+      "deltaPixels": 3627,
+      "changedFromBase": 4929,
+      "changedByRegion": [
+        0,
+        1998,
+        2384,
+        547
+      ],
+      "bbox": [
+        101,
+        2,
+        919,
+        333
+      ],
+      "encodedBytes": 17243
+    },
+    {
+      "frame": 27,
+      "time": 2.1666666666666665,
+      "deltaPixels": 3630,
+      "changedFromBase": 4905,
+      "changedByRegion": [
+        0,
+        2000,
+        2347,
+        558
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17290
+    },
+    {
+      "frame": 28,
+      "time": 2.25,
+      "deltaPixels": 3884,
+      "changedFromBase": 4796,
+      "changedByRegion": [
+        0,
+        1991,
+        2241,
+        564
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 17836
+    },
+    {
+      "frame": 29,
+      "time": 2.3333333333333335,
+      "deltaPixels": 3887,
+      "changedFromBase": 4575,
+      "changedByRegion": [
+        0,
+        2003,
+        2008,
+        564
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17825
+    },
+    {
+      "frame": 30,
+      "time": 2.4166666666666665,
+      "deltaPixels": 3906,
+      "changedFromBase": 4670,
+      "changedByRegion": [
+        0,
+        1999,
+        2092,
+        579
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 18061
+    },
+    {
+      "frame": 31,
+      "time": 2.5,
+      "deltaPixels": 3942,
+      "changedFromBase": 4789,
+      "changedByRegion": [
+        0,
+        1989,
+        2225,
+        575
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 18014
+    },
+    {
+      "frame": 32,
+      "time": 2.5833333333333335,
+      "deltaPixels": 3956,
+      "changedFromBase": 4869,
+      "changedByRegion": [
+        0,
+        1994,
+        2308,
+        567
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18047
+    },
+    {
+      "frame": 33,
+      "time": 2.6666666666666665,
+      "deltaPixels": 3959,
+      "changedFromBase": 4926,
+      "changedByRegion": [
+        0,
+        1992,
+        2360,
+        574
+      ],
+      "bbox": [
+        101,
+        2,
+        919,
+        333
+      ],
+      "encodedBytes": 18130
+    },
+    {
+      "frame": 34,
+      "time": 2.75,
+      "deltaPixels": 4003,
+      "changedFromBase": 4949,
+      "changedByRegion": [
+        0,
+        1995,
+        2374,
+        580
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18100
+    },
+    {
+      "frame": 35,
+      "time": 2.8333333333333335,
+      "deltaPixels": 4011,
+      "changedFromBase": 4956,
+      "changedByRegion": [
+        0,
+        1999,
+        2394,
+        563
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 18290
+    },
+    {
+      "frame": 36,
+      "time": 2.9166666666666665,
+      "deltaPixels": 3985,
+      "changedFromBase": 4962,
+      "changedByRegion": [
+        0,
+        2006,
+        2387,
+        569
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 18401
+    },
+    {
+      "frame": 37,
+      "time": 3,
+      "deltaPixels": 4032,
+      "changedFromBase": 4955,
+      "changedByRegion": [
+        0,
+        2007,
+        2381,
+        567
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18435
+    },
+    {
+      "frame": 38,
+      "time": 3.0833333333333335,
+      "deltaPixels": 4026,
+      "changedFromBase": 4863,
+      "changedByRegion": [
+        0,
+        2004,
+        2309,
+        550
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18312
+    },
+    {
+      "frame": 39,
+      "time": 3.1666666666666665,
+      "deltaPixels": 3972,
+      "changedFromBase": 4685,
+      "changedByRegion": [
+        0,
+        1999,
+        2139,
+        547
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18185
+    },
+    {
+      "frame": 40,
+      "time": 3.25,
+      "deltaPixels": 3974,
+      "changedFromBase": 4668,
+      "changedByRegion": [
+        0,
+        2007,
+        2121,
+        540
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18119
+    },
+    {
+      "frame": 41,
+      "time": 3.3333333333333335,
+      "deltaPixels": 3910,
+      "changedFromBase": 4862,
+      "changedByRegion": [
+        0,
+        2013,
+        2292,
+        557
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18073
+    },
+    {
+      "frame": 42,
+      "time": 3.4166666666666665,
+      "deltaPixels": 3945,
+      "changedFromBase": 4922,
+      "changedByRegion": [
+        0,
+        2013,
+        2356,
+        553
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18300
+    },
+    {
+      "frame": 43,
+      "time": 3.5,
+      "deltaPixels": 3929,
+      "changedFromBase": 4940,
+      "changedByRegion": [
+        0,
+        2002,
+        2385,
+        553
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18210
+    },
+    {
+      "frame": 44,
+      "time": 3.5833333333333335,
+      "deltaPixels": 3905,
+      "changedFromBase": 4960,
+      "changedByRegion": [
+        0,
+        1998,
+        2412,
+        550
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 18371
+    },
+    {
+      "frame": 45,
+      "time": 3.6666666666666665,
+      "deltaPixels": 3920,
+      "changedFromBase": 4979,
+      "changedByRegion": [
+        0,
+        2006,
+        2420,
+        553
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18281
+    },
+    {
+      "frame": 46,
+      "time": 3.75,
+      "deltaPixels": 3834,
+      "changedFromBase": 4979,
+      "changedByRegion": [
+        0,
+        2002,
+        2415,
+        562
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18303
+    },
+    {
+      "frame": 47,
+      "time": 3.8333333333333335,
+      "deltaPixels": 3734,
+      "changedFromBase": 4957,
+      "changedByRegion": [
+        0,
+        2006,
+        2391,
+        560
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 17703
+    },
+    {
+      "frame": 48,
+      "time": 3.9166666666666665,
+      "deltaPixels": 3714,
+      "changedFromBase": 4903,
+      "changedByRegion": [
+        0,
+        2010,
+        2331,
+        562
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17846
+    },
+    {
+      "frame": 49,
+      "time": 4,
+      "deltaPixels": 3535,
+      "changedFromBase": 4644,
+      "changedByRegion": [
+        0,
+        2013,
+        2065,
+        566
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17175
+    },
+    {
+      "frame": 50,
+      "time": 4.083333333333333,
+      "deltaPixels": 3569,
+      "changedFromBase": 4907,
+      "changedByRegion": [
+        0,
+        2004,
+        2341,
+        562
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17272
+    },
+    {
+      "frame": 51,
+      "time": 4.166666666666667,
+      "deltaPixels": 3486,
+      "changedFromBase": 4974,
+      "changedByRegion": [
+        0,
+        1999,
+        2423,
+        552
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 16675
+    },
+    {
+      "frame": 52,
+      "time": 4.25,
+      "deltaPixels": 3317,
+      "changedFromBase": 5006,
+      "changedByRegion": [
+        0,
+        2003,
+        2457,
+        546
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 15923
+    },
+    {
+      "frame": 53,
+      "time": 4.333333333333333,
+      "deltaPixels": 3206,
+      "changedFromBase": 5020,
+      "changedByRegion": [
+        0,
+        1994,
+        2472,
+        554
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 15560
+    },
+    {
+      "frame": 54,
+      "time": 4.416666666666667,
+      "deltaPixels": 3175,
+      "changedFromBase": 5041,
+      "changedByRegion": [
+        0,
+        2000,
+        2484,
+        557
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 15480
+    },
+    {
+      "frame": 55,
+      "time": 4.5,
+      "deltaPixels": 3235,
+      "changedFromBase": 5049,
+      "changedByRegion": [
+        0,
+        1998,
+        2490,
+        561
+      ],
+      "bbox": [
+        101,
+        3,
+        919,
+        333
+      ],
+      "encodedBytes": 15919
+    },
+    {
+      "frame": 56,
+      "time": 4.583333333333333,
+      "deltaPixels": 3236,
+      "changedFromBase": 5061,
+      "changedByRegion": [
+        0,
+        2005,
+        2494,
+        562
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 15935
+    },
+    {
+      "frame": 57,
+      "time": 4.666666666666667,
+      "deltaPixels": 3343,
+      "changedFromBase": 5067,
+      "changedByRegion": [
+        0,
+        2003,
+        2503,
+        561
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 16757
+    },
+    {
+      "frame": 58,
+      "time": 4.75,
+      "deltaPixels": 3328,
+      "changedFromBase": 5072,
+      "changedByRegion": [
+        0,
+        2009,
+        2501,
+        562
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16549
+    },
+    {
+      "frame": 59,
+      "time": 4.833333333333333,
+      "deltaPixels": 3364,
+      "changedFromBase": 5079,
+      "changedByRegion": [
+        0,
+        2018,
+        2504,
+        557
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 16769
+    },
+    {
+      "frame": 60,
+      "time": 4.916666666666667,
+      "deltaPixels": 3368,
+      "changedFromBase": 5088,
+      "changedByRegion": [
+        0,
+        2018,
+        2507,
+        563
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16811
+    },
+    {
+      "frame": 61,
+      "time": 5,
+      "deltaPixels": 3290,
+      "changedFromBase": 5071,
+      "changedByRegion": [
+        0,
+        2008,
+        2505,
+        558
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16376
+    },
+    {
+      "frame": 62,
+      "time": 5.083333333333333,
+      "deltaPixels": 3377,
+      "changedFromBase": 5072,
+      "changedByRegion": [
+        0,
+        2003,
+        2507,
+        562
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16468
+    },
+    {
+      "frame": 63,
+      "time": 5.166666666666667,
+      "deltaPixels": 3275,
+      "changedFromBase": 5081,
+      "changedByRegion": [
+        0,
+        2007,
+        2509,
+        565
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 16196
+    },
+    {
+      "frame": 64,
+      "time": 5.25,
+      "deltaPixels": 3232,
+      "changedFromBase": 5064,
+      "changedByRegion": [
+        0,
+        2009,
+        2502,
+        553
+      ],
+      "bbox": [
+        101,
+        4,
+        919,
+        333
+      ],
+      "encodedBytes": 15879
+    },
+    {
+      "frame": 65,
+      "time": 5.333333333333333,
+      "deltaPixels": 3272,
+      "changedFromBase": 5062,
+      "changedByRegion": [
+        0,
+        2007,
+        2500,
+        555
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 15971
+    },
+    {
+      "frame": 66,
+      "time": 5.416666666666667,
+      "deltaPixels": 3353,
+      "changedFromBase": 5062,
+      "changedByRegion": [
+        0,
+        2007,
+        2498,
+        557
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16044
+    },
+    {
+      "frame": 67,
+      "time": 5.5,
+      "deltaPixels": 3389,
+      "changedFromBase": 5056,
+      "changedByRegion": [
+        0,
+        2008,
+        2492,
+        556
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 16528
+    },
+    {
+      "frame": 68,
+      "time": 5.583333333333333,
+      "deltaPixels": 3443,
+      "changedFromBase": 5046,
+      "changedByRegion": [
+        0,
+        2005,
+        2487,
+        554
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 16594
+    },
+    {
+      "frame": 69,
+      "time": 5.666666666666667,
+      "deltaPixels": 3470,
+      "changedFromBase": 5045,
+      "changedByRegion": [
+        0,
+        2003,
+        2487,
+        555
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 16481
+    },
+    {
+      "frame": 70,
+      "time": 5.75,
+      "deltaPixels": 3570,
+      "changedFromBase": 5034,
+      "changedByRegion": [
+        0,
+        2002,
+        2479,
+        553
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17111
+    },
+    {
+      "frame": 71,
+      "time": 5.833333333333333,
+      "deltaPixels": 3579,
+      "changedFromBase": 5015,
+      "changedByRegion": [
+        0,
+        2001,
+        2470,
+        544
+      ],
+      "bbox": [
+        101,
+        3,
+        919,
+        333
+      ],
+      "encodedBytes": 17078
+    },
+    {
+      "frame": 72,
+      "time": 5.916666666666667,
+      "deltaPixels": 3468,
+      "changedFromBase": 5007,
+      "changedByRegion": [
+        0,
+        2009,
+        2460,
+        538
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 16806
+    },
+    {
+      "frame": 73,
+      "time": 6,
+      "deltaPixels": 3693,
+      "changedFromBase": 4980,
+      "changedByRegion": [
+        0,
+        2006,
+        2428,
+        546
+      ],
+      "bbox": [
+        101,
+        4,
+        920,
+        333
+      ],
+      "encodedBytes": 16867
+    },
+    {
+      "frame": 74,
+      "time": 6.083333333333333,
+      "deltaPixels": 3535,
+      "changedFromBase": 4933,
+      "changedByRegion": [
+        0,
+        2005,
+        2388,
+        540
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 17049
+    },
+    {
+      "frame": 75,
+      "time": 6.166666666666667,
+      "deltaPixels": 3528,
+      "changedFromBase": 4891,
+      "changedByRegion": [
+        0,
+        2004,
+        2343,
+        544
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17157
+    },
+    {
+      "frame": 76,
+      "time": 6.25,
+      "deltaPixels": 3771,
+      "changedFromBase": 4764,
+      "changedByRegion": [
+        0,
+        2001,
+        2216,
+        547
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17417
+    },
+    {
+      "frame": 77,
+      "time": 6.333333333333333,
+      "deltaPixels": 3752,
+      "changedFromBase": 4497,
+      "changedByRegion": [
+        0,
+        2003,
+        1961,
+        533
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17632
+    },
+    {
+      "frame": 78,
+      "time": 6.416666666666667,
+      "deltaPixels": 3769,
+      "changedFromBase": 4627,
+      "changedByRegion": [
+        0,
+        2014,
+        2082,
+        531
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17840
+    },
+    {
+      "frame": 79,
+      "time": 6.5,
+      "deltaPixels": 3800,
+      "changedFromBase": 4755,
+      "changedByRegion": [
+        0,
+        2011,
+        2208,
+        536
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 17547
+    },
+    {
+      "frame": 80,
+      "time": 6.583333333333333,
+      "deltaPixels": 3880,
+      "changedFromBase": 4848,
+      "changedByRegion": [
+        0,
+        2014,
+        2297,
+        537
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18003
+    },
+    {
+      "frame": 81,
+      "time": 6.666666666666667,
+      "deltaPixels": 3902,
+      "changedFromBase": 4903,
+      "changedByRegion": [
+        0,
+        2012,
+        2352,
+        539
+      ],
+      "bbox": [
+        101,
+        3,
+        919,
+        333
+      ],
+      "encodedBytes": 17970
+    },
+    {
+      "frame": 82,
+      "time": 6.75,
+      "deltaPixels": 3906,
+      "changedFromBase": 4921,
+      "changedByRegion": [
+        0,
+        2002,
+        2382,
+        537
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 18293
+    },
+    {
+      "frame": 83,
+      "time": 6.833333333333333,
+      "deltaPixels": 3963,
+      "changedFromBase": 4933,
+      "changedByRegion": [
+        0,
+        2007,
+        2387,
+        539
+      ],
+      "bbox": [
+        101,
+        2,
+        919,
+        333
+      ],
+      "encodedBytes": 18154
+    },
+    {
+      "frame": 84,
+      "time": 6.916666666666667,
+      "deltaPixels": 3906,
+      "changedFromBase": 4917,
+      "changedByRegion": [
+        0,
+        2000,
+        2375,
+        542
+      ],
+      "bbox": [
+        101,
+        3,
+        919,
+        333
+      ],
+      "encodedBytes": 18198
+    },
+    {
+      "frame": 85,
+      "time": 7,
+      "deltaPixels": 3997,
+      "changedFromBase": 4904,
+      "changedByRegion": [
+        0,
+        1994,
+        2360,
+        550
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18232
+    },
+    {
+      "frame": 86,
+      "time": 7.083333333333333,
+      "deltaPixels": 3939,
+      "changedFromBase": 4830,
+      "changedByRegion": [
+        0,
+        1992,
+        2301,
+        537
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17893
+    },
+    {
+      "frame": 87,
+      "time": 7.166666666666667,
+      "deltaPixels": 3896,
+      "changedFromBase": 4659,
+      "changedByRegion": [
+        0,
+        1990,
+        2138,
+        531
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18029
+    },
+    {
+      "frame": 88,
+      "time": 7.25,
+      "deltaPixels": 3902,
+      "changedFromBase": 4629,
+      "changedByRegion": [
+        0,
+        1983,
+        2121,
+        525
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18010
+    },
+    {
+      "frame": 89,
+      "time": 7.333333333333333,
+      "deltaPixels": 3851,
+      "changedFromBase": 4823,
+      "changedByRegion": [
+        0,
+        1978,
+        2305,
+        540
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17939
+    },
+    {
+      "frame": 90,
+      "time": 7.416666666666667,
+      "deltaPixels": 3901,
+      "changedFromBase": 4896,
+      "changedByRegion": [
+        0,
+        1989,
+        2369,
+        538
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 17959
+    },
+    {
+      "frame": 91,
+      "time": 7.5,
+      "deltaPixels": 3904,
+      "changedFromBase": 4941,
+      "changedByRegion": [
+        0,
+        1993,
+        2403,
+        545
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18205
+    },
+    {
+      "frame": 92,
+      "time": 7.583333333333333,
+      "deltaPixels": 3862,
+      "changedFromBase": 4957,
+      "changedByRegion": [
+        0,
+        1998,
+        2417,
+        542
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 18113
+    },
+    {
+      "frame": 93,
+      "time": 7.666666666666667,
+      "deltaPixels": 3839,
+      "changedFromBase": 4963,
+      "changedByRegion": [
+        0,
+        1995,
+        2420,
+        548
+      ],
+      "bbox": [
+        101,
+        3,
+        920,
+        333
+      ],
+      "encodedBytes": 18143
+    },
+    {
+      "frame": 94,
+      "time": 7.75,
+      "deltaPixels": 3804,
+      "changedFromBase": 4956,
+      "changedByRegion": [
+        0,
+        1994,
+        2418,
+        544
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 18018
+    },
+    {
+      "frame": 95,
+      "time": 7.833333333333333,
+      "deltaPixels": 3780,
+      "changedFromBase": 4934,
+      "changedByRegion": [
+        0,
+        2004,
+        2390,
+        540
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 17831
+    },
+    {
+      "frame": 96,
+      "time": 7.916666666666667,
+      "deltaPixels": 3735,
+      "changedFromBase": 4873,
+      "changedByRegion": [
+        0,
+        2012,
+        2326,
+        535
+      ],
+      "bbox": [
+        101,
+        2,
+        920,
+        333
+      ],
+      "encodedBytes": 17518
+    }
+  ],
+  "hashes": [
+    "26fa3c77",
+    "f3c3d46a",
+    "f841775f",
+    "3da7b86b",
+    "58403cd6",
+    "2688c860",
+    "b9db011a",
+    "4246337a",
+    "bd0b8da6",
+    "393de8ea",
+    "f17589d9",
+    "51358700",
+    "595f25bc",
+    "25a1693e",
+    "e4235ee",
+    "b7a36d79",
+    "4dbe1cf1",
+    "323c5242",
+    "1e0bbefd",
+    "2356bde0",
+    "2fff26ed",
+    "14e8c9cd",
+    "12ad4235",
+    "6627052e",
+    "ac985f22",
+    "7a9668e6",
+    "a5f1fd45",
+    "d9e5b7fa",
+    "a5a7ba1d",
+    "b499bc47",
+    "d912bc90",
+    "bc381847",
+    "cb5c3a73",
+    "c96c5af7",
+    "556387c4",
+    "ccb42661",
+    "e93ead8d",
+    "5c44af21",
+    "f2e41ac2",
+    "610f2b9c",
+    "22485971",
+    "11181d46",
+    "f4e1b2df",
+    "3a196025",
+    "d0da0e2",
+    "b519eac4",
+    "271813c8",
+    "95bd49da",
+    "35e22db9",
+    "47ca06da",
+    "efba1cb1",
+    "f59f7857",
+    "4f2539b7",
+    "ddedafbf",
+    "44cb11b0",
+    "6dd5008c",
+    "c88ab6c0",
+    "98436b4b",
+    "46e24851",
+    "d940e24f",
+    "b76f72bc",
+    "5602a141",
+    "bf483137",
+    "84a6cd78",
+    "e0b4f218",
+    "ea370dcc",
+    "b93959e6",
+    "f8f5a68c",
+    "4205743b",
+    "bc88d98c",
+    "1472c285",
+    "b8f1b514",
+    "371a93c0",
+    "1d6caa03",
+    "f8a058f6",
+    "eaeac649",
+    "a07b0d5c",
+    "b2168b11",
+    "1b2a63f2",
+    "4fcfd29a",
+    "1d04976e",
+    "4c698a74",
+    "bf52b218",
+    "f2ee86e1",
+    "c3df2809",
+    "666de916",
+    "a2c8d304",
+    "6c03da22",
+    "24aa5353",
+    "e3c20501",
+    "d6542dfd",
+    "f2826f",
+    "e7d3c498",
+    "2064c485",
+    "6ef75838",
+    "bcefb3ad"
+  ],
+  "maskCounts": {
+    "water": 2159,
+    "clouds": 2983,
+    "flagBounding": 3561
+  }
+}

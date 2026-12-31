@@ -1,0 +1,120 @@
+{
+  "theme": "Y1-04",
+  "batch": 34,
+  "scope": "optional background animation diagnostic actual rendered APNG; not formal WebM",
+  "sources": {
+    "qaFull": {
+      "path": "../scene-4k/QA-full.png",
+      "gitBlob": "be8341e0f729b71e71fc4d0c27881b4bee3eaf4f",
+      "width": 1024,
+      "height": 512
+    },
+    "qaSky": {
+      "path": "../scene-4k/sky/QA-sky.png",
+      "gitBlob": "d13548dc60ff25864c9355f8681e3b30e522ae4d",
+      "width": 1024,
+      "height": 512
+    },
+    "full": {
+      "path": "../scene-4k/Y1-04-full.png",
+      "gitBlob": "948e9b6360fc92967b4dffccbb7be4c3087edfd6",
+      "width": 4096,
+      "height": 2048
+    },
+    "sky": {
+      "path": "../scene-4k/sky/Y1-04-sky.png",
+      "gitBlob": "9573d25b912c690bca63b24963c403b9ce956fdf",
+      "width": 4096,
+      "height": 2048
+    },
+    "far": {
+      "path": "../scene-4k/far/Y1-04-far.png",
+      "gitBlob": "9cb6a5b67dfd2aed12617bbb88ea3fb8d2b99c4e",
+      "width": 4096,
+      "height": 2048
+    },
+    "farTop": {
+      "path": "QA-far-top.png",
+      "gitBlob": "801817431419efe46a6434e76a1c726ddb821f13",
+      "width": 1024,
+      "height": 120,
+      "areaReductionSampleMismatch": 0
+    }
+  },
+  "preview": {
+    "file": "QA-loop.png",
+    "gitBlob": "9ebd2adf05702cab9806db742ed8f9ab02f82ef4",
+    "width": 1024,
+    "height": 512,
+    "frames": 96,
+    "fps": 12,
+    "durationSeconds": 8,
+    "loop": true,
+    "plays": 0,
+    "crcBad": 0,
+    "sequenceBad": 0,
+    "roundtripMismatch": 0,
+    "illegalChanges": 0,
+    "distinct": 96,
+    "seamMismatch": 0,
+    "lastToFirstPixels": 3543,
+    "bytes": 2645690
+  },
+  "motionMask": {
+    "file": "QA-motion-mask.png",
+    "gitBlob": "8e7f76af8dea3a648e79650aa1b70b443b65e504",
+    "counts": {
+      "water": 2159,
+      "clouds": 2983,
+      "flagBounding": 3561
+    }
+  },
+  "actualMask": {
+    "file": "QA-motion-actual.png",
+    "gitBlob": "a9b98bc385adc987acdf39587b971fd7cb56968e",
+    "eightSampleUnionByRegion": [
+      0,
+      2089,
+      2587,
+      802
+    ]
+  },
+  "detail": {
+    "file": "QA-detail-contact.png",
+    "gitBlob": "dc92ef78a04e26b8191cc5ee596bb4a2b3b26aec",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "regions": [
+      "caramel cascade",
+      "frosting cascade",
+      "main flag",
+      "cirrus",
+      "cream cloud"
+    ]
+  },
+  "formal": {
+    "file": "Y1-04-loop.webm",
+    "status": "NOT GENERATED; executor offline; formal source full/mid/near readback rejected by connector size",
+    "width": 1920,
+    "height": 960,
+    "durationSeconds": 8,
+    "fps": 24,
+    "frames": 192,
+    "script": "render-webm.mjs",
+    "source": "native 4096x2048 FULL/SKY/FAR area downsample, not preview enlargement",
+    "gameAcceptancePending": true
+  },
+  "limitations": [
+    "Clouds shift locally with periodic motion, not continuous one-way cloud transport",
+    "No actual encoded WebM or device playback tested",
+    "Required BGM and SFX still pending export/commit"
+  ]
+}
