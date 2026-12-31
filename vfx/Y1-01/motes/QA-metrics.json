@@ -1,0 +1,40 @@
+{
+  "width": 512,
+  "height": 512,
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "frames": 16,
+  "fps": 12,
+  "pixelRoundTripIdentical": true,
+  "phaseOffsetFrames": 12,
+  "periodicFrame17EqualsFrame1": true,
+  "allFrameEdgesAlphaZero": true,
+  "seam": {
+    "from": 16,
+    "to": 1,
+    "alphaL1": 51.192156862745705,
+    "premulColorL1": 110.90199154171516
+  },
+  "meanTransition": {
+    "alphaL1": 58.441666666667594,
+    "premulColorL1": 127.33955594002335
+  },
+  "apng": {
+    "crcOK": true,
+    "frames": 16,
+    "fcTL": 16,
+    "fdAT": 15,
+    "delay": [
+      1,
+      12
+    ],
+    "sequenceContinuous": true,
+    "loop": true
+  },
+  "blendWhitePixels": [
+    0,
+    0,
+    0,
+    0
+  ]
+}
