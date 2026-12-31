@@ -1,0 +1,46 @@
+{
+  "theme": "Y1-04",
+  "canvas": {
+    "width": 4096,
+    "height": 2048
+  },
+  "assets": [
+    {
+      "source": "originals/foundation-native.png",
+      "x": 962,
+      "y": 563,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "source": "originals/castle-wings-native.png",
+      "x": 1320.5,
+      "y": 10,
+      "width": 1455,
+      "height": 727
+    },
+    {
+      "source": "../gate-source/gate-arch-native.png",
+      "x": 1718,
+      "y": 297,
+      "width": 660,
+      "height": 440
+    }
+  ],
+  "portal": {
+    "axisX": 2048,
+    "lightFocusY": 482,
+    "openingMask": "connected transparent opening from bottom center; castle occlusion only, floor maintained"
+  },
+  "road": {
+    "centerX": 2048,
+    "approxFrontY": 1230,
+    "approxFrontX": [
+      1710,
+      2386
+    ],
+    "midLayerMinimumOverlapPx": 80,
+    "notes": "verify all parallax displacement extremes; do not leave road or bridge suspended"
+  },
+  "status": "far delivered, full scene and real-game verification pending"
+}
