@@ -1,0 +1,85 @@
+{
+  "theme": "Y1-04",
+  "batch": 27,
+  "source": {
+    "path": "originals/Y1-04-candy-material-reference.png",
+    "gitBlob": "153e97e05464a52c90d64e619ee887bf4c49ea15",
+    "width": 1774,
+    "height": 887,
+    "channels": "RGBA",
+    "bytes": 2095570,
+    "role": "Original ImageGen material/shape art reference; five 128×128 native luminance-highpass patches for fine sugar grain, original entire reference retained, not upscaled as the finished object"
+  },
+  "assets": [
+    {
+      "file": "Y1-04-swirl.png",
+      "gitBlob": "840b19451f2c77e005fa4f5cf27a28419a8ff6fc",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 3528349,
+      "diff": 0,
+      "transparent": 1497644,
+      "opaque": 2690832,
+      "partial": 5828,
+      "hidden": 0,
+      "rotDiff": 0,
+      "outerNonzero": 0,
+      "innerNonzero": 0,
+      "alpha128Bounds": [
+        98,
+        98,
+        1949,
+        1949
+      ],
+      "outerRadius": 926,
+      "innerRadius": 0
+    },
+    {
+      "file": "Y1-04-ring.png",
+      "gitBlob": "2b4f88e7d558338c653231496c640cdf3b854890",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 2621305,
+      "diff": 0,
+      "transparent": 2281600,
+      "opaque": 1903776,
+      "partial": 8928,
+      "hidden": 0,
+      "rotDiff": 0,
+      "outerNonzero": 0,
+      "innerNonzero": 0,
+      "alpha128Bounds": [
+        98,
+        98,
+        1949,
+        1949
+      ],
+      "outerRadius": 926,
+      "innerRadius": 500.04
+    }
+  ],
+  "sceneQA": {
+    "file": "../scene-4k/QA-full.png",
+    "gitBlob": "be8341e0f729b71e71fc4d0c27881b4bee3eaf4f",
+    "role": "Previously released actual full scene preview; diagnostic composition only"
+  },
+  "motion": {
+    "path": "QA-core-orbit.png",
+    "gitBlob": "067f59408b8288c5452cb215c35b82e5d7a6212d",
+    "w": 640,
+    "h": 320,
+    "frames": 18,
+    "fps": 12,
+    "seconds": 1.5,
+    "bytes": 6714911,
+    "crcBad": 0,
+    "loopDiff": 0,
+    "discRadius": 93,
+    "ringRadius": 208,
+    "ringHoleRadius": 112.32000000000001,
+    "unprojectedClearance": 19.320000000000007,
+    "textureOrder": "ring back -> swirl -> ring front",
+    "note": "Diagnostic 2.5D sprite orbit, not full game or physically lit 3D model"
+  },
+  "status": "Both formal 2048 RGBA assets delivered, visual and numerical circle/hole QA passed, in-game rotation / lighting / VFX and audio pending"
+}
