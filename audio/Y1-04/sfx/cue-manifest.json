@@ -1,0 +1,263 @@
+{
+  "theme": "Y1-04",
+  "batch": "33-B",
+  "sampleRate": 48000,
+  "channels": 2,
+  "pcmBitDepth": 16,
+  "assetCount": 9,
+  "notes": "建議事件映射，未修改正式程式",
+  "cues": [
+    {
+      "name": "enter",
+      "asset": "Y1-04-sfx-enter.wav",
+      "source": "sources/source-enter.wav",
+      "event": "入口／THEME_SFX.candy.enter",
+      "duration": 0.9,
+      "onsetMs": 10,
+      "truePeakDbTP": -8.49972148956041,
+      "finalPCM16Sha256": "2ae71258873b1c6f483c06093ca91e7758e79baa27802c03cd6431d82c38ef03"
+    },
+    {
+      "name": "dive",
+      "asset": "Y1-04-sfx-dive.wav",
+      "source": "sources/source-dive.wav",
+      "event": "穿越／THEME_SFX.candy.dive",
+      "duration": 1.2,
+      "onsetMs": 10,
+      "truePeakDbTP": -9.000096114779138,
+      "finalPCM16Sha256": "61b9d4efa8bf80a83a205ff31ad9faf3c0326f2674476cc3151900e0b603ed47"
+    },
+    {
+      "name": "open",
+      "asset": "Y1-04-sfx-open.wav",
+      "source": "sources/source-open.wav",
+      "event": "開包撕封事件",
+      "duration": 0.8,
+      "onsetMs": 10,
+      "truePeakDbTP": -9.000096114779138,
+      "finalPCM16Sha256": "37e00a63d032007b13325a03f65aa117392b0baf11af25de9c5a40396365ed81"
+    },
+    {
+      "name": "gather",
+      "asset": "Y1-04-sfx-gather.wav",
+      "source": "sources/source-gather.wav",
+      "event": "聚集／THEME_SFX.candy.gather",
+      "duration": 2,
+      "onsetMs": 10,
+      "truePeakDbTP": -11.752860848869133,
+      "finalPCM16Sha256": "42804e9375060b3d3e422f597b8731f93060a090ed18c8620fb22e1fabfc75bc"
+    },
+    {
+      "name": "rank",
+      "asset": "Y1-04-sfx-rank.wav",
+      "source": "sources/source-rank.wav",
+      "event": "既有升階事件",
+      "duration": 0.6,
+      "onsetMs": 10,
+      "truePeakDbTP": -12.457126088043836,
+      "finalPCM16Sha256": "34ff331132fa39bde4f6649eee3020295f4852b9ace12dc972f73ed22f96328a"
+    },
+    {
+      "name": "burst",
+      "asset": "Y1-04-sfx-burst.wav",
+      "source": "sources/source-burst.wav",
+      "event": "爆發／THEME_SFX.candy.burst",
+      "duration": 1.5,
+      "onsetMs": 10,
+      "truePeakDbTP": -6.000241179748528,
+      "finalPCM16Sha256": "193ac4223963c4892117d425c5ad713df4060de1d15336e9955f2ed84b48bd6a"
+    },
+    {
+      "name": "reveal-ssr",
+      "asset": "Y1-04-sfx-reveal-ssr.wav",
+      "source": "sources/source-reveal-ssr.wav",
+      "event": "既有SSR揭曉",
+      "duration": 2.4,
+      "onsetMs": 10,
+      "truePeakDbTP": -7.499958656440215,
+      "finalPCM16Sha256": "b4b27be7dabe1e81dcd9b6974c5c7010a7029019fba55effea5f5718337cb9ac"
+    },
+    {
+      "name": "reveal-ur",
+      "asset": "Y1-04-sfx-reveal-ur.wav",
+      "source": "sources/source-reveal-ur.wav",
+      "event": "既有UR揭曉",
+      "duration": 2.8,
+      "onsetMs": 10,
+      "truePeakDbTP": -6.576646142658181,
+      "finalPCM16Sha256": "e4c32ca312aea124eb241da3aba9c0dd31c76419c6bec08c73af1263559c8157"
+    },
+    {
+      "name": "form",
+      "asset": "Y1-04-sfx-form.wav",
+      "source": "sources/source-form.wav",
+      "event": "既有toggleForm",
+      "duration": 1,
+      "onsetMs": 10,
+      "truePeakDbTP": -8.999781674169057,
+      "finalPCM16Sha256": "689c8840fbe3ec2784f390fd965327514fe0e8b96a1dfafdf6053e8bcb2d8e0d"
+    }
+  ],
+  "rankSuggestedRates": {
+    "C6": 1,
+    "D6": 1.122462048309373,
+    "E6": 1.2599210498948732,
+    "G6": 1.4983070768766815,
+    "A6": 1.681792830507429
+  },
+  "nonBindingPreviewTimeline": [
+    [
+      0,
+      "enter",
+      1
+    ],
+    [
+      1.3,
+      "dive",
+      1
+    ],
+    [
+      3.88,
+      "open",
+      1
+    ],
+    [
+      4.18,
+      "gather",
+      1
+    ],
+    [
+      5.45,
+      "rank",
+      1
+    ],
+    [
+      5.87,
+      "rank",
+      1.122462048309373
+    ],
+    [
+      6.29,
+      "rank",
+      1.2599210498948732
+    ],
+    [
+      6.65,
+      "burst",
+      1
+    ]
+  ],
+  "revealTime": 7.5,
+  "busGain": {
+    "bgm": 0.7,
+    "sfx": 0.65
+  },
+  "integrationStatus": "offline numeric QA complete; actual game and subjective listening pending",
+  "gitBinaryBlobs": [
+    {
+      "name": "Y1-04-sfx-enter.wav",
+      "size": 172844,
+      "sha": "a5bbb9f951c84c5162ba2e4fecbb642adbb9d895"
+    },
+    {
+      "name": "sources/source-enter.wav",
+      "size": 172844,
+      "sha": "0d9913263319a2fd285349b9c6345451bbe73286"
+    },
+    {
+      "name": "Y1-04-sfx-dive.wav",
+      "size": 230444,
+      "sha": "b1edd88848c1655411da7c125410fb0fce102bd1"
+    },
+    {
+      "name": "sources/source-dive.wav",
+      "size": 230444,
+      "sha": "24cf695ce798175fb6ae066f243ec77f81ce959f"
+    },
+    {
+      "name": "Y1-04-sfx-open.wav",
+      "size": 153644,
+      "sha": "b364a4580b824d97c02808a3354ee34047dd0c5f"
+    },
+    {
+      "name": "sources/source-open.wav",
+      "size": 153644,
+      "sha": "e3f1e2bc6adfa0243b60e3a645fb9163ed66172e"
+    },
+    {
+      "name": "Y1-04-sfx-gather.wav",
+      "size": 384044,
+      "sha": "3748b9b1b1f5d3e39b0974af6fb430d4bae9e506"
+    },
+    {
+      "name": "sources/source-gather.wav",
+      "size": 384044,
+      "sha": "f896c28dfb6e0997d8e2ade59a2b2121dd587e85"
+    },
+    {
+      "name": "Y1-04-sfx-rank.wav",
+      "size": 115244,
+      "sha": "af4088499cf28df12fae3979a2a9c7700697b7f6"
+    },
+    {
+      "name": "sources/source-rank.wav",
+      "size": 115244,
+      "sha": "2c5788d2ec3759331696f1c6f41617a74aaec5aa"
+    },
+    {
+      "name": "Y1-04-sfx-burst.wav",
+      "size": 288044,
+      "sha": "42814bff63d90642ff09783ad351927fe7a8b676"
+    },
+    {
+      "name": "sources/source-burst.wav",
+      "size": 288044,
+      "sha": "9e987f54be920fcda7fcc709792197a5a383661e"
+    },
+    {
+      "name": "Y1-04-sfx-reveal-ssr.wav",
+      "size": 460844,
+      "sha": "38b9b214439b86b9276671c2123484fcbb6e31ac"
+    },
+    {
+      "name": "sources/source-reveal-ssr.wav",
+      "size": 460844,
+      "sha": "02e3f92a469603cdc7dd5904b4db3004c12d6971"
+    },
+    {
+      "name": "Y1-04-sfx-reveal-ur.wav",
+      "size": 537644,
+      "sha": "7b1db3342caf8105accae4ebd74e4c8ccc507ef9"
+    },
+    {
+      "name": "sources/source-reveal-ur.wav",
+      "size": 537644,
+      "sha": "9bd0562358f119cbe9515089a8391db4f1d0bfe9"
+    },
+    {
+      "name": "Y1-04-sfx-form.wav",
+      "size": 192044,
+      "sha": "5bf546d2032e982d27a807da9512828bce7ff497"
+    },
+    {
+      "name": "sources/source-form.wav",
+      "size": 192044,
+      "sha": "0fa35d89b0c8fa5a795d7db49d5845d61f65546c"
+    },
+    {
+      "name": "QA-sequence.ogg",
+      "size": 236139,
+      "sha": "c67f875238e567177efa480a29b71329822a9b04"
+    },
+    {
+      "name": "QA-mix-reveal-ssr.ogg",
+      "size": 211708,
+      "sha": "a186afdb91ce058b47bcc4c1d341394fd2ff9527"
+    },
+    {
+      "name": "QA-mix-reveal-ur.ogg",
+      "size": 211633,
+      "sha": "bd63185c7110762c211960fcf11a69214e74ff2f"
+    }
+  ]
+}
