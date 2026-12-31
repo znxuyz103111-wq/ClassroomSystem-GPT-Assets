@@ -1,0 +1,162 @@
+{
+  "theme": "Y1-04",
+  "batch": 28,
+  "source": {
+    "file": "sources/cream-material-source.png",
+    "gitBlob": "cceceb7cfc067e5f4c625b9255c20bc0cb8d1464",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1017598,
+    "method": "ImageGen original material sheet, untouched"
+  },
+  "clean": {
+    "file": "sources/cream-components-clean.png",
+    "gitBlob": "972e6c8622341ce37102d18740b5661bca59f948",
+    "seeds": [
+      24340,
+      13585,
+      814201,
+      877560,
+      1082070,
+      1130616,
+      1360214,
+      1192255,
+      995209,
+      1411740
+    ],
+    "roles": [
+      "forked cream jet",
+      "S ribbon",
+      "folded cream curl",
+      "7 independent droplets"
+    ]
+  },
+  "asset": {
+    "file": "Y1-04-fx-cream.png",
+    "gitBlob": "b6eccff259b132da224676605f39e7989a475f5f",
+    "bytes": 6231750,
+    "width": 4096,
+    "height": 4096,
+    "channels": 4,
+    "sampleCount": 67108864,
+    "diff": 0,
+    "peakFrame": [
+      20
+    ],
+    "first": {
+      "frame": 1,
+      "alphaSum": 3880,
+      "nonzero": 88,
+      "visibleAlpha4": 68,
+      "box": [
+        251,
+        251,
+        260,
+        260
+      ],
+      "edgeAlpha4px": 0,
+      "fadeScale": 1,
+      "rawAlphaSum": 3880
+    },
+    "last": {
+      "frame": 64,
+      "alphaSum": 0,
+      "nonzero": 0,
+      "visibleAlpha4": 0,
+      "box": null,
+      "edgeAlpha4px": 0,
+      "fadeScale": 0.7573507324767659,
+      "rawAlphaSum": 0
+    },
+    "maxEdge": 0,
+    "distinct": 64,
+    "fade": {
+      "kBefore": 0,
+      "kAfter": 0.00631656395118242
+    },
+    "rawPeak": 21,
+    "zeros": [
+      64
+    ]
+  },
+  "sheet": {
+    "id": "Y1-04-fx-cream",
+    "file": "Y1-04-fx-cream.png",
+    "width": 4096,
+    "height": 4096,
+    "columns": 8,
+    "rows": 8,
+    "frameWidth": 512,
+    "frameHeight": 512,
+    "frameCount": 64,
+    "fps": 24,
+    "durationSeconds": 2.6666666666666665,
+    "order": "row-major-left-to-right-top-to-bottom",
+    "loop": false,
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "premultipliedAlpha": false,
+    "blend": "normal",
+    "peakFrameOneBased": 20,
+    "usage": "stage 5 candy kingdom cream splash",
+    "optionalAdditive": {
+      "wholeSheet": false,
+      "reason": "bright actual scene clipped white even at 22%; independently composed low-opacity glow may be tested separately"
+    },
+    "schemaNote": "通用交接格式；Claude 請依目前 ArcVfx.sheetFx 的實際 manifest schema 映射欄位，不宣稱為現有庫原生格式。"
+  },
+  "peak": {
+    "frame": 20,
+    "alphaSum": 16463086,
+    "nonzero": 166652,
+    "visibleAlpha4": 112119,
+    "box": [
+      57,
+      66,
+      449,
+      448
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 16463086
+  },
+  "motion": {
+    "file": "QA-animation.png",
+    "gitBlob": "49419404e109f511e3da9d1c9072806af31509a3",
+    "width": 320,
+    "height": 320,
+    "frames": 64,
+    "fps": 24,
+    "seconds": 2.6666666666666665,
+    "bytes": 2126474,
+    "crcBad": 0,
+    "loop": false
+  },
+  "blend": {
+    "file": "QA-blend.png",
+    "sceneSource": "../../../cards/Y1-04/scene-4k/QA-full.png",
+    "sceneGitBlob": "be8341e0f729b71e71fc4d0c27881b4bee3eaf4f",
+    "frame": 20,
+    "labels": [
+      "normal dark",
+      "normal actual scene",
+      "add 80% dark",
+      "add 22% actual scene"
+    ],
+    "whitePixels": [
+      0,
+      0,
+      0,
+      6174
+    ],
+    "visiblePixels": [
+      105466,
+      105466,
+      105466,
+      105466
+    ]
+  },
+  "status": "formal spritesheet and numerical/visual offline QA delivered; game effects library integration, device & audio timing pending"
+}

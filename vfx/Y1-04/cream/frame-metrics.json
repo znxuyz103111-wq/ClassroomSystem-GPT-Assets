@@ -1,0 +1,952 @@
+[
+  {
+    "frame": 1,
+    "alphaSum": 3880,
+    "nonzero": 88,
+    "visibleAlpha4": 68,
+    "box": [
+      251,
+      251,
+      260,
+      260
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 3880
+  },
+  {
+    "frame": 2,
+    "alphaSum": 9876,
+    "nonzero": 240,
+    "visibleAlpha4": 172,
+    "box": [
+      249,
+      249,
+      262,
+      262
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 9876
+  },
+  {
+    "frame": 3,
+    "alphaSum": 18616,
+    "nonzero": 448,
+    "visibleAlpha4": 332,
+    "box": [
+      246,
+      246,
+      265,
+      265
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 18616
+  },
+  {
+    "frame": 4,
+    "alphaSum": 73058,
+    "nonzero": 3616,
+    "visibleAlpha4": 1599,
+    "box": [
+      234,
+      234,
+      282,
+      280
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 73058
+  },
+  {
+    "frame": 5,
+    "alphaSum": 268107,
+    "nonzero": 10134,
+    "visibleAlpha4": 6384,
+    "box": [
+      213,
+      199,
+      338,
+      297
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 268107
+  },
+  {
+    "frame": 6,
+    "alphaSum": 909426,
+    "nonzero": 15418,
+    "visibleAlpha4": 11672,
+    "box": [
+      189,
+      188,
+      353,
+      319
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 909426
+  },
+  {
+    "frame": 7,
+    "alphaSum": 1815164,
+    "nonzero": 20193,
+    "visibleAlpha4": 15737,
+    "box": [
+      180,
+      181,
+      362,
+      326
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 1815164
+  },
+  {
+    "frame": 8,
+    "alphaSum": 2644491,
+    "nonzero": 25663,
+    "visibleAlpha4": 19982,
+    "box": [
+      171,
+      177,
+      369,
+      332
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 2644491
+  },
+  {
+    "frame": 9,
+    "alphaSum": 3523184,
+    "nonzero": 33457,
+    "visibleAlpha4": 25313,
+    "box": [
+      163,
+      171,
+      375,
+      339
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 3523184
+  },
+  {
+    "frame": 10,
+    "alphaSum": 4487344,
+    "nonzero": 44042,
+    "visibleAlpha4": 31426,
+    "box": [
+      151,
+      163,
+      382,
+      348
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 4487344
+  },
+  {
+    "frame": 11,
+    "alphaSum": 5510549,
+    "nonzero": 57035,
+    "visibleAlpha4": 38927,
+    "box": [
+      140,
+      149,
+      389,
+      362
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 5510549
+  },
+  {
+    "frame": 12,
+    "alphaSum": 6694972,
+    "nonzero": 72036,
+    "visibleAlpha4": 47997,
+    "box": [
+      129,
+      134,
+      397,
+      377
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 6694972
+  },
+  {
+    "frame": 13,
+    "alphaSum": 8004716,
+    "nonzero": 88516,
+    "visibleAlpha4": 58184,
+    "box": [
+      118,
+      121,
+      404,
+      390
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 8004716
+  },
+  {
+    "frame": 14,
+    "alphaSum": 9421599,
+    "nonzero": 105172,
+    "visibleAlpha4": 68760,
+    "box": [
+      108,
+      109,
+      412,
+      402
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 9421599
+  },
+  {
+    "frame": 15,
+    "alphaSum": 10977066,
+    "nonzero": 121476,
+    "visibleAlpha4": 79178,
+    "box": [
+      98,
+      98,
+      419,
+      413
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 10977066
+  },
+  {
+    "frame": 16,
+    "alphaSum": 12509495,
+    "nonzero": 136776,
+    "visibleAlpha4": 89214,
+    "box": [
+      84,
+      88,
+      427,
+      423
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 12509495
+  },
+  {
+    "frame": 17,
+    "alphaSum": 13916597,
+    "nonzero": 150324,
+    "visibleAlpha4": 98104,
+    "box": [
+      73,
+      80,
+      434,
+      431
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 13916597
+  },
+  {
+    "frame": 18,
+    "alphaSum": 15155250,
+    "nonzero": 160984,
+    "visibleAlpha4": 105253,
+    "box": [
+      64,
+      72,
+      441,
+      437
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 15155250
+  },
+  {
+    "frame": 19,
+    "alphaSum": 16053032,
+    "nonzero": 165472,
+    "visibleAlpha4": 110083,
+    "box": [
+      59,
+      67,
+      447,
+      445
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 16053032
+  },
+  {
+    "frame": 20,
+    "alphaSum": 16463086,
+    "nonzero": 166652,
+    "visibleAlpha4": 112119,
+    "box": [
+      57,
+      66,
+      449,
+      448
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 1,
+    "rawAlphaSum": 16463086
+  },
+  {
+    "frame": 21,
+    "alphaSum": 16392188,
+    "nonzero": 166652,
+    "visibleAlpha4": 112679,
+    "box": [
+      57,
+      66,
+      453,
+      448
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9937033436010623,
+    "rawAlphaSum": 16501268
+  },
+  {
+    "frame": 22,
+    "alphaSum": 16249882,
+    "nonzero": 166652,
+    "visibleAlpha4": 113672,
+    "box": [
+      54,
+      66,
+      458,
+      447
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9874463350839309,
+    "rawAlphaSum": 16451091
+  },
+  {
+    "frame": 23,
+    "alphaSum": 16055193,
+    "nonzero": 166652,
+    "visibleAlpha4": 115110,
+    "box": [
+      48,
+      67,
+      463,
+      451
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9812287247995171,
+    "rawAlphaSum": 16352561
+  },
+  {
+    "frame": 24,
+    "alphaSum": 15756280,
+    "nonzero": 166652,
+    "visibleAlpha4": 116857,
+    "box": [
+      42,
+      68,
+      468,
+      460
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9750502646706867,
+    "rawAlphaSum": 16156058
+  },
+  {
+    "frame": 25,
+    "alphaSum": 15295326,
+    "nonzero": 166556,
+    "visibleAlpha4": 118308,
+    "box": [
+      35,
+      69,
+      472,
+      470
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9689107081823621,
+    "rawAlphaSum": 15786333
+  },
+  {
+    "frame": 26,
+    "alphaSum": 14656763,
+    "nonzero": 166326,
+    "visibleAlpha4": 119423,
+    "box": [
+      29,
+      69,
+      477,
+      479
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9628098103716864,
+    "rawAlphaSum": 15215220
+  },
+  {
+    "frame": 27,
+    "alphaSum": 13788761,
+    "nonzero": 166502,
+    "visibleAlpha4": 120614,
+    "box": [
+      25,
+      69,
+      482,
+      488
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9567473278182496,
+    "rawAlphaSum": 14411775
+  },
+  {
+    "frame": 28,
+    "alphaSum": 12778328,
+    "nonzero": 166802,
+    "visibleAlpha4": 123464,
+    "box": [
+      21,
+      66,
+      486,
+      495
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9507230186343762,
+    "rawAlphaSum": 13437073
+  },
+  {
+    "frame": 29,
+    "alphaSum": 11701388,
+    "nonzero": 165985,
+    "visibleAlpha4": 125983,
+    "box": [
+      19,
+      63,
+      489,
+      477
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9447366424554747,
+    "rawAlphaSum": 12381152
+  },
+  {
+    "frame": 30,
+    "alphaSum": 10573983,
+    "nonzero": 165062,
+    "visibleAlpha4": 129158,
+    "box": [
+      15,
+      59,
+      491,
+      480
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9387879604304465,
+    "rawAlphaSum": 11260254
+  },
+  {
+    "frame": 31,
+    "alphaSum": 9437353,
+    "nonzero": 162048,
+    "visibleAlpha4": 129627,
+    "box": [
+      52,
+      58,
+      491,
+      473
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9328767352121565,
+    "rawAlphaSum": 10114094
+  },
+  {
+    "frame": 32,
+    "alphaSum": 8287229,
+    "nonzero": 158936,
+    "visibleAlpha4": 127184,
+    "box": [
+      50,
+      59,
+      493,
+      482
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9270027309479628,
+    "rawAlphaSum": 8940567
+  },
+  {
+    "frame": 33,
+    "alphaSum": 7144445,
+    "nonzero": 154363,
+    "visibleAlpha4": 124486,
+    "box": [
+      49,
+      60,
+      492,
+      490
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9211657132703066,
+    "rawAlphaSum": 7755740
+  },
+  {
+    "frame": 34,
+    "alphaSum": 6091483,
+    "nonzero": 148896,
+    "visibleAlpha4": 122296,
+    "box": [
+      49,
+      61,
+      468,
+      490
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9153654492873611,
+    "rawAlphaSum": 6657763
+  },
+  {
+    "frame": 35,
+    "alphaSum": 5142720,
+    "nonzero": 144038,
+    "visibleAlpha4": 108969,
+    "box": [
+      50,
+      63,
+      470,
+      494
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9096017075737394,
+    "rawAlphaSum": 5640865
+  },
+  {
+    "frame": 36,
+    "alphaSum": 4272620,
+    "nonzero": 137173,
+    "visibleAlpha4": 88392,
+    "box": [
+      49,
+      69,
+      473,
+      488
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.9038742581612604,
+    "rawAlphaSum": 4714797
+  },
+  {
+    "frame": 37,
+    "alphaSum": 3508717,
+    "nonzero": 129921,
+    "visibleAlpha4": 81959,
+    "box": [
+      54,
+      68,
+      474,
+      481
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8981828725297744,
+    "rawAlphaSum": 3901458
+  },
+  {
+    "frame": 38,
+    "alphaSum": 2835648,
+    "nonzero": 121220,
+    "visibleAlpha4": 75524,
+    "box": [
+      69,
+      66,
+      473,
+      469
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8925273235980434,
+    "rawAlphaSum": 3170764
+  },
+  {
+    "frame": 39,
+    "alphaSum": 2241299,
+    "nonzero": 111384,
+    "visibleAlpha4": 66628,
+    "box": [
+      64,
+      64,
+      476,
+      474
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8869073857146831,
+    "rawAlphaSum": 2519863
+  },
+  {
+    "frame": 40,
+    "alphaSum": 1729666,
+    "nonzero": 99014,
+    "visibleAlpha4": 55990,
+    "box": [
+      59,
+      62,
+      467,
+      477
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8813228346491576,
+    "rawAlphaSum": 1953070
+  },
+  {
+    "frame": 41,
+    "alphaSum": 1301421,
+    "nonzero": 81529,
+    "visibleAlpha4": 38166,
+    "box": [
+      54,
+      61,
+      468,
+      466
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8757734475828342,
+    "rawAlphaSum": 1475984
+  },
+  {
+    "frame": 42,
+    "alphaSum": 961320,
+    "nonzero": 49979,
+    "visibleAlpha4": 20983,
+    "box": [
+      49,
+      61,
+      468,
+      473
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.870259003100092,
+    "rawAlphaSum": 1101919
+  },
+  {
+    "frame": 43,
+    "alphaSum": 736754,
+    "nonzero": 26513,
+    "visibleAlpha4": 16522,
+    "box": [
+      45,
+      60,
+      470,
+      480
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8647792811794887,
+    "rawAlphaSum": 851192
+  },
+  {
+    "frame": 44,
+    "alphaSum": 573002,
+    "nonzero": 21754,
+    "visibleAlpha4": 12241,
+    "box": [
+      40,
+      59,
+      473,
+      485
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8593340631849811,
+    "rawAlphaSum": 668195
+  },
+  {
+    "frame": 45,
+    "alphaSum": 449179,
+    "nonzero": 20267,
+    "visibleAlpha4": 11044,
+    "box": [
+      36,
+      59,
+      455,
+      478
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8539231318572023,
+    "rawAlphaSum": 523224
+  },
+  {
+    "frame": 46,
+    "alphaSum": 338890,
+    "nonzero": 15850,
+    "visibleAlpha4": 6450,
+    "box": [
+      31,
+      59,
+      458,
+      458
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8485462713047927,
+    "rawAlphaSum": 396184
+  },
+  {
+    "frame": 47,
+    "alphaSum": 258229,
+    "nonzero": 13924,
+    "visibleAlpha4": 5398,
+    "box": [
+      27,
+      59,
+      461,
+      466
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8432032669957866,
+    "rawAlphaSum": 304371
+  },
+  {
+    "frame": 48,
+    "alphaSum": 193891,
+    "nonzero": 8308,
+    "visibleAlpha4": 4298,
+    "box": [
+      23,
+      60,
+      463,
+      474
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8378939057490524,
+    "rawAlphaSum": 230634
+  },
+  {
+    "frame": 49,
+    "alphaSum": 141963,
+    "nonzero": 6782,
+    "visibleAlpha4": 3606,
+    "box": [
+      20,
+      61,
+      466,
+      470
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8326179757257868,
+    "rawAlphaSum": 170531
+  },
+  {
+    "frame": 50,
+    "alphaSum": 103277,
+    "nonzero": 5531,
+    "visibleAlpha4": 3145,
+    "box": [
+      65,
+      62,
+      468,
+      476
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8273752664210624,
+    "rawAlphaSum": 124656
+  },
+  {
+    "frame": 51,
+    "alphaSum": 73430,
+    "nonzero": 4650,
+    "visibleAlpha4": 2452,
+    "box": [
+      63,
+      64,
+      471,
+      444
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8221655686554294,
+    "rawAlphaSum": 89181
+  },
+  {
+    "frame": 52,
+    "alphaSum": 51482,
+    "nonzero": 3902,
+    "visibleAlpha4": 2103,
+    "box": [
+      62,
+      66,
+      473,
+      405
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.816988674566569,
+    "rawAlphaSum": 62840
+  },
+  {
+    "frame": 53,
+    "alphaSum": 36100,
+    "nonzero": 3503,
+    "visibleAlpha4": 1466,
+    "box": [
+      60,
+      70,
+      347,
+      408
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8118443776009998,
+    "rawAlphaSum": 44238
+  },
+  {
+    "frame": 54,
+    "alphaSum": 24361,
+    "nonzero": 2789,
+    "visibleAlpha4": 1020,
+    "box": [
+      58,
+      70,
+      349,
+      412
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8067324725058368,
+    "rawAlphaSum": 30017
+  },
+  {
+    "frame": 55,
+    "alphaSum": 16641,
+    "nonzero": 2209,
+    "visibleAlpha4": 522,
+    "box": [
+      95,
+      67,
+      350,
+      415
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.8016527553206021,
+    "rawAlphaSum": 20387
+  },
+  {
+    "frame": 56,
+    "alphaSum": 11157,
+    "nonzero": 1502,
+    "visibleAlpha4": 446,
+    "box": [
+      94,
+      65,
+      351,
+      417
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7966050233690866,
+    "rawAlphaSum": 13812
+  },
+  {
+    "frame": 57,
+    "alphaSum": 6857,
+    "nonzero": 878,
+    "visibleAlpha4": 419,
+    "box": [
+      93,
+      62,
+      352,
+      420
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7915890752512638,
+    "rawAlphaSum": 8614
+  },
+  {
+    "frame": 58,
+    "alphaSum": 4106,
+    "nonzero": 425,
+    "visibleAlpha4": 109,
+    "box": [
+      91,
+      60,
+      353,
+      422
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7866047108352537,
+    "rawAlphaSum": 5095
+  },
+  {
+    "frame": 59,
+    "alphaSum": 2822,
+    "nonzero": 119,
+    "visibleAlpha4": 111,
+    "box": [
+      90,
+      119,
+      353,
+      424
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7816517312493384,
+    "rawAlphaSum": 3649
+  },
+  {
+    "frame": 60,
+    "alphaSum": 1962,
+    "nonzero": 117,
+    "visibleAlpha4": 109,
+    "box": [
+      89,
+      119,
+      354,
+      426
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7767299388740265,
+    "rawAlphaSum": 2572
+  },
+  {
+    "frame": 61,
+    "alphaSum": 1216,
+    "nonzero": 110,
+    "visibleAlpha4": 106,
+    "box": [
+      89,
+      119,
+      354,
+      427
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7718391373341689,
+    "rawAlphaSum": 1608
+  },
+  {
+    "frame": 62,
+    "alphaSum": 614,
+    "nonzero": 113,
+    "visibleAlpha4": 100,
+    "box": [
+      88,
+      119,
+      354,
+      427
+    ],
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7669791314911232,
+    "rawAlphaSum": 816
+  },
+  {
+    "frame": 63,
+    "alphaSum": 207,
+    "nonzero": 106,
+    "visibleAlpha4": 0,
+    "box": null,
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7621497274349679,
+    "rawAlphaSum": 207
+  },
+  {
+    "frame": 64,
+    "alphaSum": 0,
+    "nonzero": 0,
+    "visibleAlpha4": 0,
+    "box": null,
+    "edgeAlpha4px": 0,
+    "fadeScale": 0.7573507324767659,
+    "rawAlphaSum": 0
+  }
+]
