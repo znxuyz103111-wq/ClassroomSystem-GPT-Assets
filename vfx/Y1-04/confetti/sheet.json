@@ -1,0 +1,28 @@
+{
+  "id": "Y1-04-fx-confetti",
+  "file": "Y1-04-fx-confetti.png",
+  "width": 4096,
+  "height": 4096,
+  "columns": 8,
+  "rows": 8,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "frameCount": 64,
+  "fps": 24,
+  "durationSeconds": 2.6666666666666665,
+  "order": "row-major-left-to-right-top-to-bottom",
+  "loop": false,
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "premultipliedAlpha": false,
+  "blend": "normal",
+  "peakFrameOneBased": 20,
+  "usage": "stage 5 candy kingdom colored candy shard burst",
+  "optionalAdditive": {
+    "wholeSheet": false,
+    "reason": "Full additive clips candy facets; do not use full-sheet additive."
+  },
+  "schemaNote": "通用交接格式；Claude 請依實際 ArcVfx.sheetFx manifest 映射；未修改遊戲。"
+}
