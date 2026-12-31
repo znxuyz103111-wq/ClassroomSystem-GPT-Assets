@@ -1,0 +1,552 @@
+{
+  "theme": "Y1-01",
+  "audioSampleRate": 48000,
+  "channels": 2,
+  "processing": "Sound-generated audio edited only: lead-in trim, fades, gain; pitch-scaled single jade chime into D major pentatonic; source-derived harmonic layers increase with rank",
+  "sourceRankDominantHz": 582.803,
+  "effects": {
+    "open": {
+      "source": "open",
+      "seconds": 0.9,
+      "samples": 43200,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -11.5,
+      "truePeakDBTP": -11.5,
+      "peakDBFS": -11.989,
+      "rmsDBFS": -34.84,
+      "trimmedLeadingMs": 154,
+      "estimatedAcousticOnsetMs": 10,
+      "estimatedActivityEndMs": 285,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 7773.4,
+      "sha256": "7fcea1adee7bc1edf0b4282d5ed8b3094fd68c75d1523d5c082977b0c5f804cb"
+    },
+    "gather": {
+      "source": "gather",
+      "seconds": 2.0,
+      "samples": 96000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -10.5,
+      "truePeakDBTP": -10.5,
+      "peakDBFS": -10.506,
+      "rmsDBFS": -26.653,
+      "trimmedLeadingMs": 20,
+      "estimatedAcousticOnsetMs": 10,
+      "estimatedActivityEndMs": 1373,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 851.1,
+      "sha256": "cc859511df75f998e9e038c7404039cb4b4e4c22b7a2ac7ba714eb20e9c23687"
+    },
+    "burst": {
+      "source": "burst",
+      "seconds": 1.5,
+      "samples": 72000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -7.5,
+      "truePeakDBTP": -7.5,
+      "peakDBFS": -7.506,
+      "rmsDBFS": -21.431,
+      "trimmedLeadingMs": 46,
+      "estimatedAcousticOnsetMs": 10,
+      "estimatedActivityEndMs": 1291,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 175.2,
+      "sha256": "fd7010193d7ec1be8d86d27c15abe14766707bf623e073041cf8e8e039870e1d"
+    },
+    "reveal-ssr": {
+      "source": "reveal-ssr",
+      "seconds": 2.4,
+      "samples": 115200,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -8.5,
+      "truePeakDBTP": -8.5,
+      "peakDBFS": -8.505,
+      "rmsDBFS": -22.301,
+      "trimmedLeadingMs": 20,
+      "estimatedAcousticOnsetMs": 10,
+      "estimatedActivityEndMs": 2174,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 349.3,
+      "sha256": "8fe19e8bda292d0c4c54211c10a81a8c53c5cd65fc09464d00f0c4c68ffff4c3"
+    },
+    "reveal-ur": {
+      "source": "reveal-ur",
+      "seconds": 2.8,
+      "samples": 134400,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -6.5,
+      "truePeakDBTP": -6.5,
+      "peakDBFS": -6.506,
+      "rmsDBFS": -20.797,
+      "trimmedLeadingMs": 46,
+      "estimatedAcousticOnsetMs": 10,
+      "estimatedActivityEndMs": 2450,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 811.6,
+      "sha256": "2f81409567025e0338bce7be570f0374bab261bc4a03c5ef111f3ccaf80b4827"
+    },
+    "form": {
+      "source": "form",
+      "seconds": 1.0,
+      "samples": 48000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -10.0,
+      "truePeakDBTP": -10.0,
+      "peakDBFS": -10.833,
+      "rmsDBFS": -26.789,
+      "trimmedLeadingMs": 21,
+      "estimatedAcousticOnsetMs": 10,
+      "estimatedActivityEndMs": 899,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 9628.6,
+      "sha256": "27cdad9f7299c38702fc78e1dad6b6b0c4742a17b13ea27948fc2a4fd10d513e"
+    },
+    "rank1": {
+      "source": "rank-source",
+      "seconds": 0.8,
+      "samples": 38400,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -14,
+      "truePeakDBTP": -14.0,
+      "peakDBFS": -14.008,
+      "rmsDBFS": -23.615,
+      "trimmedLeadingMs": 9,
+      "estimatedAcousticOnsetMs": 9,
+      "estimatedActivityEndMs": 738,
+      "last20msRMSDBFS": -103.552,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 589.0,
+      "sha256": "7bd857e8cbefa926fde2686b62e86286e579afa008fff1b7a7efe1c24d469a84",
+      "note": "D5",
+      "targetPitchHz": 587.33,
+      "measuredPitchHz": 587.315,
+      "pitchDeviationCents": -0.04,
+      "sourceDominantPitchHz": 582.803,
+      "resampleRatio": "4764/4801",
+      "sourceDerivedHarmonicLayers": [
+        {
+          "harmonicMultiple": 2,
+          "relativeLinearGainDB": -18,
+          "offsetMilliseconds": 2.5
+        },
+        {
+          "harmonicMultiple": 3,
+          "relativeLinearGainDB": -27,
+          "offsetMilliseconds": 5.0
+        }
+      ]
+    },
+    "rank2": {
+      "source": "rank-source",
+      "seconds": 0.8,
+      "samples": 38400,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -12.8,
+      "truePeakDBTP": -12.8,
+      "peakDBFS": -12.805,
+      "rmsDBFS": -22.871,
+      "trimmedLeadingMs": 7,
+      "estimatedAcousticOnsetMs": 9,
+      "estimatedActivityEndMs": 656,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 662.4,
+      "sha256": "815cea208336c4a1ff79e1ea5da16783749a2c65ac1db64b94d5dd025a7b4435",
+      "note": "E5",
+      "targetPitchHz": 659.255,
+      "measuredPitchHz": 659.211,
+      "pitchDeviationCents": -0.11,
+      "sourceDominantPitchHz": 582.803,
+      "resampleRatio": "3560/4027",
+      "sourceDerivedHarmonicLayers": [
+        {
+          "harmonicMultiple": 2,
+          "relativeLinearGainDB": -16,
+          "offsetMilliseconds": 2.5
+        },
+        {
+          "harmonicMultiple": 3,
+          "relativeLinearGainDB": -24,
+          "offsetMilliseconds": 5.0
+        }
+      ]
+    },
+    "rank3": {
+      "source": "rank-source",
+      "seconds": 0.8,
+      "samples": 38400,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -11.7,
+      "truePeakDBTP": -11.7,
+      "peakDBFS": -11.708,
+      "rmsDBFS": -23.445,
+      "trimmedLeadingMs": 5,
+      "estimatedAcousticOnsetMs": 9,
+      "estimatedActivityEndMs": 583,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 742.5,
+      "sha256": "75adb2b0e65150d06c9df6cf642b01e1dc0810160b1d0731a8f842f387acd3ab",
+      "note": "F#5",
+      "targetPitchHz": 739.989,
+      "measuredPitchHz": 739.921,
+      "pitchDeviationCents": -0.16,
+      "sourceDominantPitchHz": 582.803,
+      "resampleRatio": "1294/1643",
+      "sourceDerivedHarmonicLayers": [
+        {
+          "harmonicMultiple": 2,
+          "relativeLinearGainDB": -14,
+          "offsetMilliseconds": 2.5
+        },
+        {
+          "harmonicMultiple": 3,
+          "relativeLinearGainDB": -21,
+          "offsetMilliseconds": 5.0
+        },
+        {
+          "harmonicMultiple": 4,
+          "relativeLinearGainDB": -29,
+          "offsetMilliseconds": 7.5
+        }
+      ]
+    },
+    "rank4": {
+      "source": "rank-source",
+      "seconds": 0.8,
+      "samples": 38400,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -10.4,
+      "truePeakDBTP": -10.4,
+      "peakDBFS": -10.477,
+      "rmsDBFS": -22.974,
+      "trimmedLeadingMs": 3,
+      "estimatedAcousticOnsetMs": 9,
+      "estimatedActivityEndMs": 487,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 885.4,
+      "sha256": "63f292b570174743b6848c64e219e1c877509fc94ce400147c232a81b2eb70fe",
+      "note": "A5",
+      "targetPitchHz": 880.0,
+      "measuredPitchHz": 879.9,
+      "pitchDeviationCents": -0.2,
+      "sourceDominantPitchHz": 582.803,
+      "resampleRatio": "2665/4024",
+      "sourceDerivedHarmonicLayers": [
+        {
+          "harmonicMultiple": 2,
+          "relativeLinearGainDB": -12,
+          "offsetMilliseconds": 2.5
+        },
+        {
+          "harmonicMultiple": 3,
+          "relativeLinearGainDB": -18,
+          "offsetMilliseconds": 5.0
+        },
+        {
+          "harmonicMultiple": 4,
+          "relativeLinearGainDB": -25,
+          "offsetMilliseconds": 7.5
+        }
+      ]
+    },
+    "rank5": {
+      "source": "rank-source",
+      "seconds": 0.8,
+      "samples": 38400,
+      "sampleRate": 48000,
+      "channels": 2,
+      "targetTruePeakDBTP": -9.2,
+      "truePeakDBTP": -9.2,
+      "peakDBFS": -9.205,
+      "rmsDBFS": -22.089,
+      "trimmedLeadingMs": 2,
+      "estimatedAcousticOnsetMs": 9,
+      "estimatedActivityEndMs": 431,
+      "last20msRMSDBFS": -240.0,
+      "firstSample": [
+        0,
+        0
+      ],
+      "lastSample": [
+        0,
+        0
+      ],
+      "spectralCentroidHz": 994.8,
+      "sha256": "4c173c5adb10cbb56c51bcb4d7e87db322a2114f8fa659ca9cf18493542fe212",
+      "note": "B5",
+      "targetPitchHz": 987.767,
+      "measuredPitchHz": 987.646,
+      "pitchDeviationCents": -0.21,
+      "sourceDominantPitchHz": 582.803,
+      "resampleRatio": "2235/3788",
+      "sourceDerivedHarmonicLayers": [
+        {
+          "harmonicMultiple": 2,
+          "relativeLinearGainDB": -10,
+          "offsetMilliseconds": 2.5
+        },
+        {
+          "harmonicMultiple": 3,
+          "relativeLinearGainDB": -15,
+          "offsetMilliseconds": 5.0
+        },
+        {
+          "harmonicMultiple": 4,
+          "relativeLinearGainDB": -22,
+          "offsetMilliseconds": 7.5
+        },
+        {
+          "harmonicMultiple": 5,
+          "relativeLinearGainDB": -27,
+          "offsetMilliseconds": 10.0
+        }
+      ]
+    }
+  },
+  "reviewPlaylist": [
+    {
+      "effect": "open",
+      "startsAt": 0.3,
+      "duration": 0.9
+    },
+    {
+      "effect": "gather",
+      "startsAt": 1.46,
+      "duration": 2.0
+    },
+    {
+      "effect": "rank1",
+      "startsAt": 3.72,
+      "duration": 0.8
+    },
+    {
+      "effect": "rank2",
+      "startsAt": 4.78,
+      "duration": 0.8
+    },
+    {
+      "effect": "rank3",
+      "startsAt": 5.84,
+      "duration": 0.8
+    },
+    {
+      "effect": "rank4",
+      "startsAt": 6.9,
+      "duration": 0.8
+    },
+    {
+      "effect": "rank5",
+      "startsAt": 7.96,
+      "duration": 0.8
+    },
+    {
+      "effect": "burst",
+      "startsAt": 9.02,
+      "duration": 1.5
+    },
+    {
+      "effect": "reveal-ssr",
+      "startsAt": 10.78,
+      "duration": 2.4
+    },
+    {
+      "effect": "reveal-ur",
+      "startsAt": 13.44,
+      "duration": 2.8
+    },
+    {
+      "effect": "form",
+      "startsAt": 16.5,
+      "duration": 1.0
+    }
+  ],
+  "syntheticTestMix": {
+    "ssr": {
+      "durationSeconds": 15.0,
+      "truePeakDBTP": -6.801,
+      "peakDBFS": -6.806,
+      "bgmBusGain": 0.63,
+      "sfxBusGain": 0.85,
+      "events": [
+        {
+          "effect": "open",
+          "triggerSeconds": 0.15
+        },
+        {
+          "effect": "gather",
+          "triggerSeconds": 2.4
+        },
+        {
+          "effect": "rank1",
+          "triggerSeconds": 4.55
+        },
+        {
+          "effect": "rank2",
+          "triggerSeconds": 5.23
+        },
+        {
+          "effect": "rank3",
+          "triggerSeconds": 5.91
+        },
+        {
+          "effect": "rank4",
+          "triggerSeconds": 6.59
+        },
+        {
+          "effect": "rank5",
+          "triggerSeconds": 7.27
+        },
+        {
+          "effect": "burst",
+          "triggerSeconds": 8.2
+        },
+        {
+          "effect": "reveal-ssr",
+          "triggerSeconds": 9.9
+        },
+        {
+          "effect": "form",
+          "triggerSeconds": 13.0
+        }
+      ]
+    },
+    "ur": {
+      "durationSeconds": 15.0,
+      "truePeakDBTP": -6.801,
+      "peakDBFS": -6.806,
+      "bgmBusGain": 0.63,
+      "sfxBusGain": 0.85,
+      "events": [
+        {
+          "effect": "open",
+          "triggerSeconds": 0.15
+        },
+        {
+          "effect": "gather",
+          "triggerSeconds": 2.4
+        },
+        {
+          "effect": "rank1",
+          "triggerSeconds": 4.55
+        },
+        {
+          "effect": "rank2",
+          "triggerSeconds": 5.23
+        },
+        {
+          "effect": "rank3",
+          "triggerSeconds": 5.91
+        },
+        {
+          "effect": "rank4",
+          "triggerSeconds": 6.59
+        },
+        {
+          "effect": "rank5",
+          "triggerSeconds": 7.27
+        },
+        {
+          "effect": "burst",
+          "triggerSeconds": 8.2
+        },
+        {
+          "effect": "reveal-ur",
+          "triggerSeconds": 9.9
+        },
+        {
+          "effect": "form",
+          "triggerSeconds": 13.0
+        }
+      ]
+    }
+  },
+  "subjectiveListen": "pending; numerical QA does not replace playback on the game/actual mix library"
+}

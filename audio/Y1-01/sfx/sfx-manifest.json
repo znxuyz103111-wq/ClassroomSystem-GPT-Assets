@@ -1,0 +1,109 @@
+{
+  "theme": "Y1-01",
+  "sampleRate": 48000,
+  "channels": 2,
+  "format": "PCM s16le WAV",
+  "effects": {
+    "open": {
+      "file": "Y1-01-sfx-open.wav",
+      "label": "劃開卡包封口（紙與玉片）",
+      "durationSeconds": 0.9,
+      "onsetEstimateMs": 10,
+      "truePeakDBTP": -11.5
+    },
+    "gather": {
+      "file": "Y1-01-sfx-gather.wav",
+      "label": "天盤升起／鐘磬共鳴",
+      "durationSeconds": 2,
+      "onsetEstimateMs": 10,
+      "truePeakDBTP": -10.5
+    },
+    "rank1": {
+      "file": "Y1-01-sfx-rank1.wav",
+      "label": "第一階升階",
+      "durationSeconds": 0.8,
+      "onsetEstimateMs": 9,
+      "truePeakDBTP": -14,
+      "note": "D5",
+      "frequencyHz": 587.315
+    },
+    "rank2": {
+      "file": "Y1-01-sfx-rank2.wav",
+      "label": "第二階升階",
+      "durationSeconds": 0.8,
+      "onsetEstimateMs": 9,
+      "truePeakDBTP": -12.8,
+      "note": "E5",
+      "frequencyHz": 659.211
+    },
+    "rank3": {
+      "file": "Y1-01-sfx-rank3.wav",
+      "label": "第三階升階",
+      "durationSeconds": 0.8,
+      "onsetEstimateMs": 9,
+      "truePeakDBTP": -11.7,
+      "note": "F#5",
+      "frequencyHz": 739.921
+    },
+    "rank4": {
+      "file": "Y1-01-sfx-rank4.wav",
+      "label": "第四階升階",
+      "durationSeconds": 0.8,
+      "onsetEstimateMs": 9,
+      "truePeakDBTP": -10.4,
+      "note": "A5",
+      "frequencyHz": 879.9
+    },
+    "rank5": {
+      "file": "Y1-01-sfx-rank5.wav",
+      "label": "第五階升階",
+      "durationSeconds": 0.8,
+      "onsetEstimateMs": 9,
+      "truePeakDBTP": -9.2,
+      "note": "B5",
+      "frequencyHz": 987.646
+    },
+    "burst": {
+      "file": "Y1-01-sfx-burst.wav",
+      "label": "祥雲大爆發（鑼與風）",
+      "durationSeconds": 1.5,
+      "onsetEstimateMs": 10,
+      "truePeakDBTP": -7.5
+    },
+    "reveal-ssr": {
+      "file": "Y1-01-sfx-reveal-ssr.wav",
+      "label": "傳說揭曉",
+      "durationSeconds": 2.4,
+      "onsetEstimateMs": 10,
+      "truePeakDBTP": -8.5
+    },
+    "reveal-ur": {
+      "file": "Y1-01-sfx-reveal-ur.wav",
+      "label": "神話揭曉",
+      "durationSeconds": 2.8,
+      "onsetEstimateMs": 10,
+      "truePeakDBTP": -6.5
+    },
+    "form": {
+      "file": "Y1-01-sfx-form.wav",
+      "label": "型態覺醒（升調與火花）",
+      "durationSeconds": 1,
+      "onsetEstimateMs": 10,
+      "truePeakDBTP": -10
+    }
+  },
+  "sourceRelations": {
+    "rank1": "rank-source",
+    "rank2": "rank-source",
+    "rank3": "rank-source",
+    "rank4": "rank-source",
+    "rank5": "rank-source"
+  },
+  "testMix": {
+    "bgmBusGain": 0.63,
+    "sfxBusGain": 0.85,
+    "ssrTruePeakDBTP": -6.801,
+    "urTruePeakDBTP": -6.801
+  },
+  "note": "通用交接，請映射到現版本 THEME_SFX schema；測試合成時間不等於實機時間。"
+}
