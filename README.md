@@ -258,3 +258,7 @@
 ### Y1-02 第41批｜4K NEAR 與 FULL
 
 [紅漆台座、雙燈柱、四層合成與視差 QA](cards/Y1-02/scene-4k/near/QA.md) 已交候選。實機運鏡待驗。
+
+### Y1-02 第42批｜九件音效
+
+[48 kHz WAV、Sound 原始檔、事件與驗證](audio/Y1-02/sfx/QA.md)。待聽感與實機驗收，112 BPM 三層配樂仍缺。
