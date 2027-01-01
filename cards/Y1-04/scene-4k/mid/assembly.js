@@ -1,8 +1,0 @@
-// Offline art assembly, not game runtime.
-export default (lib,src,sz=1)=>{let W=Math.round(4096*sz),H=Math.round(2048*sz),p=new Uint8Array(W*H*4);let left=lib.decode(src.left),right=lib.decode(src.right),road=lib.decode(src.road);
-function clean(a){return a<=8?0:a>=250?255:Math.round((a-8)*255/242)}
-function smooth(a,b,v){let t=Math.max(0,Math.min(1,(v-a)/(b-a)));return t*t*(3-2*t)}
-function over(i,r,g,b,a){if(a<=0)return;let old=p[i+3]/255,na=a/255,oa=na+old*(1-na);if(oa<1e-6)return;let f=old*(1-na);p[i]=Math.round((r*na+p[i]*f)/oa);p[i+1]=Math.round((g*na+p[i+1]*f)/oa);p[i+2]=Math.round((b*na+p[i+2]*f)/oa);p[i+3]=Math.round(oa*255)}
-function draw(im,X,Y,width,height,mask=null,grade=null){let x0=Math.max(0,Math.floor(X*sz)),y0=Math.max(0,Math.floor(Y*sz)),x1=Math.min(W,Math.ceil((X+width)*sz)),y1=Math.min(H,Math.ceil((Y+height)*sz));for(let y=y0;y<y1;y++){let v=((y+.5)/sz-Y)*im.h/height-.5,iy=Math.floor(v),fv=v-iy;for(let x=x0;x<x1;x++){let u=((x+.5)/sz-X)*im.w/width-.5,ix=Math.floor(u),fu=u-ix,r=0,g=0,b=0,a=0;for(let dy=0;dy<2;dy++){let yy=iy+dy;if(yy<0||yy>=im.h)continue;let wy=dy?fv:1-fv;for(let dx=0;dx<2;dx++){let xx=ix+dx;if(xx<0||xx>=im.w)continue;let q=(yy*im.w+xx)*4,aa=clean(im.pixels[q+3]),w=wy*(dx?fu:1-fu)*aa;r+=im.pixels[q]*w;g+=im.pixels[q+1]*w;b+=im.pixels[q+2]*w;a+=w}}if(a>0){let f=mask?mask((x+.5)/sz,(y+.5)/sz):1;if(f>0){let rgb=grade?grade((y+.5)/sz,r/a,g/a,b/a):[r/a,g/a,b/a];over((y*W+x)*4,rgb[0],rgb[1],rgb[2],a*f)}}}}}
-draw(road,1280,960,1536,1024,(x,y)=>smooth(1025,1130,y),(y,r,g,b)=>{let t=1-.65*smooth(1140,1660,y);return [r+(255-r)*.18*t,g+(239-g)*.36*t,b+(210-b)*.34*t]});draw(left,0,645,1774,887);draw(right,2322,645,1774,887);return {w:W,h:H,c:4,pixels:p}
-};

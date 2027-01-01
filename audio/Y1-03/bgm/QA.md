@@ -1,1 +1,0 @@
-春櫻花精｜Sound 原創母帶指定長笛、豎琴、木琴和撥弦。120 BPM，64 小節，三層 48 kHz 各 6144000 樣本。base 常駐、energy 加打擊、reveal 加明亮泛音。三層同起，尾段交叉淡化。共用母帶時頻分層，非獨立錄音。合播四倍估峰 −8.77 dBTP。source 依序為無損 FLAC 分段，build.py 以 FFmpeg、NumPy、SciPy 重建。未實聽，和聲銜接、樂器與實機尚待檢查。
