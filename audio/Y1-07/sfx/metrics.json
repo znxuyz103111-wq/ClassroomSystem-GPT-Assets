@@ -1,0 +1,75 @@
+{
+  "sbubble": {
+    "file": "Y1-07-sfx-sbubble.wav",
+    "samples": 84925,
+    "trim": 1475,
+    "truePeak4x": -14.0,
+    "correlation": 0.9801,
+    "rmsDB": -33.17
+  },
+  "sburst": {
+    "file": "Y1-07-sfx-sburst.wav",
+    "samples": 84593,
+    "trim": 1807,
+    "truePeak4x": -14.0,
+    "correlation": 0.9066,
+    "rmsDB": -34.54
+  },
+  "sdive": {
+    "file": "Y1-07-sfx-sdive.wav",
+    "samples": 86400,
+    "trim": 0,
+    "truePeak4x": -14.0,
+    "correlation": 0.0114,
+    "rmsDB": -34.48
+  },
+  "sgather": {
+    "file": "Y1-07-sfx-sgather.wav",
+    "samples": 85330,
+    "trim": 1070,
+    "truePeak4x": -14.0,
+    "correlation": 0.9448,
+    "rmsDB": -27.85
+  },
+  "sopen": {
+    "file": "Y1-07-sfx-sopen.wav",
+    "samples": 38721,
+    "trim": 4479,
+    "truePeak4x": -14.0,
+    "correlation": 0.9996,
+    "rmsDB": -38.2
+  },
+  "spearl": {
+    "file": "Y1-07-sfx-spearl.wav",
+    "samples": 84961,
+    "trim": 1439,
+    "truePeak4x": -14.0,
+    "correlation": 0.582,
+    "rmsDB": -37.98
+  },
+  "sreveal": {
+    "file": "Y1-07-sfx-sreveal.wav",
+    "samples": 74402,
+    "trim": 11998,
+    "truePeak4x": -14.0,
+    "correlation": 0.3222,
+    "rmsDB": -33.26
+  },
+  "sshell": {
+    "file": "Y1-07-sfx-sshell.wav",
+    "samples": 82715,
+    "trim": 3685,
+    "truePeak4x": -14.0,
+    "correlation": 0.9501,
+    "rmsDB": -47.01
+  },
+  "swave": {
+    "file": "Y1-07-sfx-swave.wav",
+    "samples": 84850,
+    "trim": 1550,
+    "truePeak4x": -14.0,
+    "correlation": 0.0128,
+    "rmsDB": -32.53
+  },
+  "all_at_once_peak_db": -5.212509781983812
+}

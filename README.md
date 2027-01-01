@@ -314,3 +314,7 @@
 ### Y1-06 第55批｜飛鯨與風之羅盤音訊
 
 [配樂](audio/Y1-06/bgm/QA.md)、[九音效](audio/Y1-06/sfx/QA.md)。六類候選已交，實機與聽感待驗。
+
+### Y1-07 第56批｜夏日海洋樂園
+
+[場景與珍珠](cards/Y1-07/scene-4k/QA.md)、[卡包與水花](cards/Y1-07/art/QA.md)、[配樂](audio/Y1-07/bgm/QA.md)、[音效](audio/Y1-07/sfx/QA.md)。六類候選與下潛圖已交，實機與聽感待驗。
