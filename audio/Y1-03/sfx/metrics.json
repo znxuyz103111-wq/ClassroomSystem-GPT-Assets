@@ -1,0 +1,75 @@
+{
+  "bud": {
+    "file": "Y1-03-sfx-bud.wav",
+    "samples": 79550,
+    "trim": 6850,
+    "truePeak4x": -14.0,
+    "correlation": 1.0,
+    "rmsDB": -35.43
+  },
+  "burst": {
+    "file": "Y1-03-sfx-burst.wav",
+    "samples": 85156,
+    "trim": 1244,
+    "truePeak4x": -9.0,
+    "correlation": 0.9308,
+    "rmsDB": -35.84
+  },
+  "fairy": {
+    "file": "Y1-03-sfx-fairy.wav",
+    "samples": 83400,
+    "trim": 3000,
+    "truePeak4x": -16.0,
+    "correlation": 0.1242,
+    "rmsDB": -45.49
+  },
+  "gather": {
+    "file": "Y1-03-sfx-gather.wav",
+    "samples": 85278,
+    "trim": 1122,
+    "truePeak4x": -14.0,
+    "correlation": 0.0371,
+    "rmsDB": -30.45
+  },
+  "grow": {
+    "file": "Y1-03-sfx-grow.wav",
+    "samples": 80842,
+    "trim": 5558,
+    "truePeak4x": -12.001,
+    "correlation": 0.9494,
+    "rmsDB": -32.53
+  },
+  "open": {
+    "file": "Y1-03-sfx-open.wav",
+    "samples": 40428,
+    "trim": 2772,
+    "truePeak4x": -14.001,
+    "correlation": 0.9999,
+    "rmsDB": -40.56
+  },
+  "petal": {
+    "file": "Y1-03-sfx-petal.wav",
+    "samples": 82851,
+    "trim": 3549,
+    "truePeak4x": -17.001,
+    "correlation": 0.987,
+    "rmsDB": -42.0
+  },
+  "reveal": {
+    "file": "Y1-03-sfx-reveal.wav",
+    "samples": 86400,
+    "trim": 0,
+    "truePeak4x": -11.0,
+    "correlation": 0.6529,
+    "rmsDB": -33.06
+  },
+  "wind": {
+    "file": "Y1-03-sfx-wind.wav",
+    "samples": 71941,
+    "trim": 14459,
+    "truePeak4x": -14.0,
+    "correlation": 0.8622,
+    "rmsDB": -41.78
+  },
+  "all_at_once_peak_db": -5.2728922688108995
+}

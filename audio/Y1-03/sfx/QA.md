@@ -1,0 +1,1 @@
+春櫻花精｜九件 Sound 單次音效，48 kHz PCM16。open 撕封、grow 生長、bud 綻放、wind 旋風、petal 花瓣、gather 聚能、burst 爆發、reveal 揭曉、fairy 振翅。保留 source 原始 WAV。build.py 以 NumPy、SciPy 重建。逐檔峰值與相位見 metrics.json，九件同起估峰 −5.27 dBTP。未實聽，音畫同步及實機驗收待辦。
