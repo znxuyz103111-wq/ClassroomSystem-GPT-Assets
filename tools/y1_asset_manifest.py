@@ -6,11 +6,11 @@ m=sys.argv[2]
 assets=[]
 for kind in ['cards','audio']:
  for p in sorted((root/kind/m).rglob(m+'-*')):
-  if p.suffix not in ['.png','.ogg','.wav'] or not p.is_file():continue
+  if p.suffix not in ['.png','.webp','.ogg','.wav'] or not p.is_file():continue
   if m=='Y1-02' and p.stem[len(m)+1:] not in 'sky far mid near full sky-wide pack pack-top pack-body shell lantern fx-peony fx-willow fx-dragon title'.split() and not p.stem.startswith((m+'-bgm-',m+'-sfx-')):continue
   b=p.read_bytes()
   item=dict(path=p.relative_to(root).as_posix(),bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),blob=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest())
-  if p.suffix=='.png':
+  if p.suffix in ('.png','.webp'):
    im=Image.open(p)
    im.load()
    item.update(size=im.size,mode=im.mode)

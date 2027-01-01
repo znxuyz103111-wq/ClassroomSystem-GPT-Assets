@@ -1,0 +1,122 @@
+[
+  {
+    "path": "cards/Y1-01/scene-4k/sky/Y1-01-sky.png",
+    "blob": "ffef164436be29fad906e820d7429192c5739e80"
+  },
+  {
+    "path": "cards/Y1-01/scene-4k/far/Y1-01-far.png",
+    "blob": "efc5e227d6449f5821fdee33f9ff7c214cd1f6a3"
+  },
+  {
+    "path": "cards/Y1-01/scene-4k/mid/Y1-01-mid.png",
+    "blob": "8b93b5117d1fb998a9b68ea172c9b569b9270c1c"
+  },
+  {
+    "path": "cards/Y1-01/scene-4k/near/Y1-01-near.png",
+    "blob": "20f8d05b80ee61dc9ebde317938f502479964657"
+  },
+  {
+    "path": "cards/Y1-01/scene-4k/Y1-01-full.png",
+    "blob": "b14e53c98e654b1c55711afb6ae8c2533f49db2b"
+  },
+  {
+    "path": "cards/Y1-01/gate-4k/matched/Y1-01-far.png",
+    "blob": "87af25788480a37ac6c5fe9cc5a793bc8afbbbef"
+  },
+  {
+    "path": "cards/Y1-01/gate-4k/matched/Y1-01-gate.png",
+    "blob": "49e3f995278a5afc94d5d341e52b8d9cda533edf"
+  },
+  {
+    "path": "cards/Y1-01/pack/Y1-01-pack.png",
+    "blob": "f264d6ce45393450d7b3432e1c338f3274b3134f"
+  },
+  {
+    "path": "cards/Y1-01/pack/Y1-01-pack-top.png",
+    "blob": "f3dde641b534337f3494d31289cf06195640e869"
+  },
+  {
+    "path": "cards/Y1-01/pack/Y1-01-pack-body.png",
+    "blob": "d64364d32b4b8202b5a94fd96207cb21f20cc15d"
+  },
+  {
+    "path": "cards/Y1-01/dial/Y1-01-dial.png",
+    "blob": "6437f3cce9a909fa74f60868bd51dcea02e1f7c9"
+  },
+  {
+    "path": "cards/Y1-01/dial/Y1-01-dial-ring.png",
+    "blob": "fa0db6e72287298fb3dfe26ab07e2e9c17dee830"
+  },
+  {
+    "path": "cards/Y1-01/title/Y1-01-title.png",
+    "blob": "5059df211a30c47330ab6b0f9c0cc8f4f0793ac1"
+  },
+  {
+    "path": "vfx/Y1-01/cloudburst/Y1-01-fx-cloudburst.png",
+    "blob": "623d021e3b5adefd2e0320de1a7ab4cfe03f5d7f"
+  },
+  {
+    "path": "vfx/Y1-01/dragonribbon/Y1-01-fx-dragonribbon.png",
+    "blob": "ea24847b539238dfdcb4322a3ed7e4c60f4cf099"
+  },
+  {
+    "path": "vfx/Y1-01/motes/Y1-01-fx-motes.png",
+    "blob": "09d9f90f10c6dcdf3ad47f97daf1780166ce156c"
+  },
+  {
+    "path": "audio/Y1-01/bgm/Y1-01-bgm-base.ogg",
+    "blob": "381bfb877e534568ed2f6aaea9ba7e20c787f952"
+  },
+  {
+    "path": "audio/Y1-01/bgm/Y1-01-bgm-energy.ogg",
+    "blob": "ac560dc1e4ff8a93893fa063a128ad7ee77382c2"
+  },
+  {
+    "path": "audio/Y1-01/bgm/Y1-01-bgm-reveal.ogg",
+    "blob": "52c5d737fab423131d62866deb4da5010e861ad0"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-open.wav",
+    "blob": "159fa6eb2df62b1bb55e16f1f2dbf49575d2f5bb"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-gather.wav",
+    "blob": "24fa84b0f902689525c52216ea510f4fca65e758"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-rank1.wav",
+    "blob": "883ba23a1ca0cdd62168ad0f3f88ab08a426ee4b"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-rank2.wav",
+    "blob": "18557afe6d280fdceb4241b5079a33391fd3d8ea"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-rank3.wav",
+    "blob": "8fa6fc9fa513db1494c1cc999cad163b11f9bdff"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-rank4.wav",
+    "blob": "1dcd3a4271e70f2a678897ffb5ec7b091cfbbec1"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-rank5.wav",
+    "blob": "416daa0739a3991517c70b366f516d5187cd2940"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-burst.wav",
+    "blob": "459f61b4721444d6a9f5eb97ceb0ef1a1f4ebf52"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-reveal-ssr.wav",
+    "blob": "997c8e0f9dae328f00224419b9cf71059bf68fdb"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-reveal-ur.wav",
+    "blob": "bb5ad1e9fa2cf2d9d3561ed90f849aa032bb7c1b"
+  },
+  {
+    "path": "audio/Y1-01/sfx/Y1-01-sfx-form.wav",
+    "blob": "397e551f578df3a750e60aa34ae0666e294c3297"
+  }
+]
