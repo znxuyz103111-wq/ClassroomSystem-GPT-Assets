@@ -1,0 +1,75 @@
+{
+  "gbeam": {
+    "file": "Y1-08-sfx-gbeam.wav",
+    "samples": 84815,
+    "trim": 1585,
+    "truePeak4x": -14.0,
+    "correlation": 0.7459,
+    "rmsDB": -34.25
+  },
+  "gburst": {
+    "file": "Y1-08-sfx-gburst.wav",
+    "samples": 85378,
+    "trim": 1022,
+    "truePeak4x": -14.0,
+    "correlation": 0.6986,
+    "rmsDB": -29.93
+  },
+  "ggather": {
+    "file": "Y1-08-sfx-ggather.wav",
+    "samples": 85108,
+    "trim": 1292,
+    "truePeak4x": -14.0,
+    "correlation": 0.0047,
+    "rmsDB": -30.38
+  },
+  "gopen": {
+    "file": "Y1-08-sfx-gopen.wav",
+    "samples": 40749,
+    "trim": 2451,
+    "truePeak4x": -14.0,
+    "correlation": 0.9999,
+    "rmsDB": -35.14
+  },
+  "gorbit": {
+    "file": "Y1-08-sfx-gorbit.wav",
+    "samples": 84494,
+    "trim": 1906,
+    "truePeak4x": -14.0,
+    "correlation": 0.788,
+    "rmsDB": -35.23
+  },
+  "gpet": {
+    "file": "Y1-08-sfx-gpet.wav",
+    "samples": 84548,
+    "trim": 1852,
+    "truePeak4x": -14.0,
+    "correlation": 0.9902,
+    "rmsDB": -33.35
+  },
+  "gportal": {
+    "file": "Y1-08-sfx-gportal.wav",
+    "samples": 84630,
+    "trim": 1770,
+    "truePeak4x": -14.0,
+    "correlation": 0.9777,
+    "rmsDB": -34.25
+  },
+  "greveal": {
+    "file": "Y1-08-sfx-greveal.wav",
+    "samples": 85086,
+    "trim": 1314,
+    "truePeak4x": -14.001,
+    "correlation": 0.698,
+    "rmsDB": -34.64
+  },
+  "gscan": {
+    "file": "Y1-08-sfx-gscan.wav",
+    "samples": 80793,
+    "trim": 5607,
+    "truePeak4x": -14.0,
+    "correlation": 0.938,
+    "rmsDB": -22.94
+  },
+  "all_at_once_peak_db": -4.670723253096157
+}

@@ -318,3 +318,7 @@
 ### Y1-07 第56批｜夏日海洋樂園
 
 [場景與珍珠](cards/Y1-07/scene-4k/QA.md)、[卡包與水花](cards/Y1-07/art/QA.md)、[配樂](audio/Y1-07/bgm/QA.md)、[音效](audio/Y1-07/sfx/QA.md)。六類候選與下潛圖已交，實機與聽感待驗。
+
+### Y1-08 第57批｜星際寵物
+
+[場景與分件](cards/Y1-08/scene-4k/QA.md)、[卡包、標題及星塵](cards/Y1-08/art/QA.md)、[配樂](audio/Y1-08/bgm/QA.md)、[音效](audio/Y1-08/sfx/QA.md)。實機與聽感待驗。

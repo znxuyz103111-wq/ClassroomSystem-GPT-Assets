@@ -1,0 +1,1 @@
+Sound 原創，指定太空合成器與琶音。五段在 475–525 ms 搜尋均有 500 ms 峰，第二段另有更強 625 ms 週期，待聽辨。與單件音效最高 −8.09 dBTP。時頻分層 base、energy、reveal 共用起點，48 kHz、64 小節，以 120 BPM 為目標，FLAC 保留來源。NumPy、SciPy、FFmpeg 重建。相位、峰值及循環接縫見 metrics.json，未實聽，音色及實機待驗。
