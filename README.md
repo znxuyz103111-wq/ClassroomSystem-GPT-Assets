@@ -334,3 +334,7 @@
 ### Y1-11 第60批｜魔法學院使魔
 
 [場景與分件](cards/Y1-11/scene-4k/QA.md)、[卡包、標題及爆發特效](cards/Y1-11/art/QA.md)、[配樂](audio/Y1-11/bgm/QA.md)、[音效](audio/Y1-11/sfx/QA.md)。實機與聽感待驗。
+
+### Y1-12 第61批｜冰雪聖誕
+
+[場景與分件](cards/Y1-12/scene-4k/QA.md)、[卡包、標題及爆發特效](cards/Y1-12/art/QA.md)、[配樂](audio/Y1-12/bgm/QA.md)、[音效](audio/Y1-12/sfx/QA.md)。實機與聽感待驗。
