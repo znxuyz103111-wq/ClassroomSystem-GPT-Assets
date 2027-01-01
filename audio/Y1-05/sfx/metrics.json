@@ -1,0 +1,75 @@
+{
+  "mboost": {
+    "file": "Y1-05-sfx-mboost.wav",
+    "samples": 81643,
+    "trim": 4757,
+    "truePeak4x": -14.0,
+    "correlation": 0.8621,
+    "rmsDB": -35.47
+  },
+  "mburst": {
+    "file": "Y1-05-sfx-mburst.wav",
+    "samples": 84332,
+    "trim": 2068,
+    "truePeak4x": -14.0,
+    "correlation": 0.4273,
+    "rmsDB": -35.67
+  },
+  "mcharge": {
+    "file": "Y1-05-sfx-mcharge.wav",
+    "samples": 84926,
+    "trim": 1474,
+    "truePeak4x": -14.0,
+    "correlation": 1.0,
+    "rmsDB": -31.78
+  },
+  "mlock": {
+    "file": "Y1-05-sfx-mlock.wav",
+    "samples": 83513,
+    "trim": 2887,
+    "truePeak4x": -14.001,
+    "correlation": 0.6549,
+    "rmsDB": -41.63
+  },
+  "mopen": {
+    "file": "Y1-05-sfx-mopen.wav",
+    "samples": 40785,
+    "trim": 2415,
+    "truePeak4x": -14.0,
+    "correlation": 0.1525,
+    "rmsDB": -37.31
+  },
+  "mplate": {
+    "file": "Y1-05-sfx-mplate.wav",
+    "samples": 86400,
+    "trim": 0,
+    "truePeak4x": -14.001,
+    "correlation": 0.8535,
+    "rmsDB": -32.79
+  },
+  "mrails": {
+    "file": "Y1-05-sfx-mrails.wav",
+    "samples": 85829,
+    "trim": 571,
+    "truePeak4x": -14.0,
+    "correlation": 0.5698,
+    "rmsDB": -34.07
+  },
+  "mreactor": {
+    "file": "Y1-05-sfx-mreactor.wav",
+    "samples": 82717,
+    "trim": 3683,
+    "truePeak4x": -14.0,
+    "correlation": 0.7689,
+    "rmsDB": -27.02
+  },
+  "mreveal": {
+    "file": "Y1-05-sfx-mreveal.wav",
+    "samples": 85338,
+    "trim": 1062,
+    "truePeak4x": -14.0,
+    "correlation": 1.0,
+    "rmsDB": -32.67
+  },
+  "all_at_once_peak_db": -5.758285404740762
+}
