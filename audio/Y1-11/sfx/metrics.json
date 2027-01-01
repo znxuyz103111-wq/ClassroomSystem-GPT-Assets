@@ -1,0 +1,75 @@
+{
+  "abook": {
+    "file": "Y1-11-sfx-abook.wav",
+    "samples": 82845,
+    "trim": 3555,
+    "truePeak4x": -14.0,
+    "correlation": 0.9722,
+    "rmsDB": -43.66
+  },
+  "aburst": {
+    "file": "Y1-11-sfx-aburst.wav",
+    "samples": 83575,
+    "trim": 2825,
+    "truePeak4x": -14.0,
+    "correlation": 0.878,
+    "rmsDB": -32.41
+  },
+  "acircle": {
+    "file": "Y1-11-sfx-acircle.wav",
+    "samples": 84455,
+    "trim": 1945,
+    "truePeak4x": -14.0,
+    "correlation": 0.9989,
+    "rmsDB": -25.47
+  },
+  "agather": {
+    "file": "Y1-11-sfx-agather.wav",
+    "samples": 81518,
+    "trim": 4882,
+    "truePeak4x": -14.001,
+    "correlation": 0.8909,
+    "rmsDB": -35.5
+  },
+  "aopen": {
+    "file": "Y1-11-sfx-aopen.wav",
+    "samples": 41986,
+    "trim": 1214,
+    "truePeak4x": -14.0,
+    "correlation": 0.9999,
+    "rmsDB": -44.55
+  },
+  "apage": {
+    "file": "Y1-11-sfx-apage.wav",
+    "samples": 82393,
+    "trim": 4007,
+    "truePeak4x": -14.0,
+    "correlation": 0.0902,
+    "rmsDB": -44.32
+  },
+  "apotion": {
+    "file": "Y1-11-sfx-apotion.wav",
+    "samples": 83500,
+    "trim": 2900,
+    "truePeak4x": -14.0,
+    "correlation": 0.9237,
+    "rmsDB": -33.13
+  },
+  "areveal": {
+    "file": "Y1-11-sfx-areveal.wav",
+    "samples": 75635,
+    "trim": 10765,
+    "truePeak4x": -14.0,
+    "correlation": 0.642,
+    "rmsDB": -36.96
+  },
+  "arune": {
+    "file": "Y1-11-sfx-arune.wav",
+    "samples": 85453,
+    "trim": 947,
+    "truePeak4x": -14.0,
+    "correlation": 0.8011,
+    "rmsDB": -36.19
+  },
+  "all_at_once_peak_db": -5.391875886198036
+}
