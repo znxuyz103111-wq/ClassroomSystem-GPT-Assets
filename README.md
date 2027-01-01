@@ -326,3 +326,7 @@
 ### Y1-09 第58批｜月光森林
 
 [場景與分件](cards/Y1-09/scene-4k/QA.md)、[卡包、標題及星塵](cards/Y1-09/art/QA.md)、[配樂](audio/Y1-09/bgm/QA.md)、[音效](audio/Y1-09/sfx/QA.md)。實機與聽感待驗。
+
+### Y1-10 第59批｜幽光鬼屋
+
+[場景與分件](cards/Y1-10/scene-4k/QA.md)、[卡包、標題及爆發特效](cards/Y1-10/art/QA.md)、[配樂](audio/Y1-10/bgm/QA.md)、[音效](audio/Y1-10/sfx/QA.md)。實機與聽感待驗。

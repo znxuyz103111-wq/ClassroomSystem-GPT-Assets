@@ -1,0 +1,75 @@
+{
+  "hburst": {
+    "file": "Y1-10-sfx-hburst.wav",
+    "samples": 83400,
+    "trim": 3000,
+    "truePeak4x": -14.0,
+    "correlation": 0.9905,
+    "rmsDB": -37.82
+  },
+  "hcandle": {
+    "file": "Y1-10-sfx-hcandle.wav",
+    "samples": 82552,
+    "trim": 3848,
+    "truePeak4x": -14.0,
+    "correlation": 0.9265,
+    "rmsDB": -37.5
+  },
+  "hchair": {
+    "file": "Y1-10-sfx-hchair.wav",
+    "samples": 70343,
+    "trim": 16057,
+    "truePeak4x": -14.001,
+    "correlation": 0.8706,
+    "rmsDB": -40.44
+  },
+  "hcreak": {
+    "file": "Y1-10-sfx-hcreak.wav",
+    "samples": 84655,
+    "trim": 1745,
+    "truePeak4x": -14.0,
+    "correlation": 0.8025,
+    "rmsDB": -30.09
+  },
+  "hflap": {
+    "file": "Y1-10-sfx-hflap.wav",
+    "samples": 72925,
+    "trim": 13475,
+    "truePeak4x": -14.001,
+    "correlation": 0.3339,
+    "rmsDB": -45.41
+  },
+  "hgather": {
+    "file": "Y1-10-sfx-hgather.wav",
+    "samples": 79230,
+    "trim": 7170,
+    "truePeak4x": -14.001,
+    "correlation": 0.6977,
+    "rmsDB": -28.55
+  },
+  "hghost": {
+    "file": "Y1-10-sfx-hghost.wav",
+    "samples": 81579,
+    "trim": 4821,
+    "truePeak4x": -14.001,
+    "correlation": 0.9246,
+    "rmsDB": -26.19
+  },
+  "hopen": {
+    "file": "Y1-10-sfx-hopen.wav",
+    "samples": 42124,
+    "trim": 1076,
+    "truePeak4x": -14.0,
+    "correlation": 1.0,
+    "rmsDB": -35.67
+  },
+  "hreveal": {
+    "file": "Y1-10-sfx-hreveal.wav",
+    "samples": 85003,
+    "trim": 1397,
+    "truePeak4x": -14.0,
+    "correlation": 0.9748,
+    "rmsDB": -37.75
+  },
+  "all_at_once_peak_db": -4.743246827646073
+}
